@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Anti Bogus Domain
-# Last Updated: 2026-11-29T14:18:07.331Z
-# Size: 778
+# Last Updated: 2026-12-01T23:55:30.052Z
+# Size: 779
 # License: AGPL 3.0
 # Homepage: https://codingmesh.github.io/ruleset/
 # GitHub: https://github.com/codingmesh/rulemesh
@@ -35,7 +35,7 @@
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-newsletters.txt
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-notifications.txt
 #
-# $content-hash-v1$:2cYSoiRgFS2x8lJf6JcEDFttZt7qjtjnyf46ITHTXms$
+# $content-hash-v1$:cQ5vsjSh3cYVbom-FexpTIjvcqzX5tof8DPVTtHdEjU$
 #########################################
 DOMAIN,ruleset.marker.rulemesh.invalid
 IP-CIDR,10.72.25.0/24,no-resolve
@@ -509,6 +509,7 @@ IP-CIDR,151.243.18.53/32
 IP-CIDR,153.3.3.226/32
 IP-CIDR,153.153.159.218/32
 IP-CIDR,153.153.176.106/32
+IP-CIDR,154.7.80.158/32
 IP-CIDR,154.199.255.184/32
 IP-CIDR,154.204.32.99/32
 IP-CIDR,154.223.16.232/32
