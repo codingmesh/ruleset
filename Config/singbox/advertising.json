@@ -744,14 +744,6 @@
       },
       {
         "type": "remote",
-        "tag": "rulemesh-domainset-steam-cn",
-        "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/steam-cn.json",
-        "update_interval": "1d",
-        "download_detour": "RuleMesh-Nodes"
-      },
-      {
-        "type": "remote",
         "tag": "rulemesh-domainset-game-download",
         "format": "source",
         "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/game-download.json",
@@ -763,6 +755,14 @@
         "tag": "rulemesh-domainset-game-downloads",
         "format": "source",
         "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/game-downloads.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
+        "tag": "rulemesh-domainset-steam-cn",
+        "format": "source",
+        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/steam-cn.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1649,13 +1649,6 @@
       },
       {
         "rule_set": [
-          "rulemesh-domainset-steam-cn"
-        ],
-        "action": "route",
-        "outbound": "RuleMesh-china"
-      },
-      {
-        "rule_set": [
           "rulemesh-domainset-game-download"
         ],
         "action": "route",
@@ -1667,6 +1660,13 @@
         ],
         "action": "route",
         "outbound": "RuleMesh-downloads"
+      },
+      {
+        "rule_set": [
+          "rulemesh-domainset-steam-cn"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-china"
       },
       {
         "rule_set": [

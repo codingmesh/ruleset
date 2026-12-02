@@ -1,10 +1,10 @@
 ! Title: Sukka's Ruleset - AdGuardHome Blocklist
-! Last modified: Wed, 02 Dec 2026 17:27:56 GMT
+! Last modified: Wed, 02 Dec 2026 17:35:23 GMT
 ! Expires: 6 hours
 ! License: https://github.com/SukkaW/Surge/blob/master/LICENSE
 ! Homepage: https://github.com/SukkaW/Surge
 ! Description: The AdGuardHome ruleset supports AD blocking, tracking protection, privacy protection, anti-mining
-! $content-hash-v1$:wvzdr0t3igbLA1RvMIxG8zCxpkz5juBoPnKr4dLS1A0$
+! $content-hash-v1$:urjnzcdW5pZjOjm6v8c3ezIhhGbAXk3D6mhz-xdrD0c$
 !
 ||data^
 ||null^
@@ -8856,7 +8856,6 @@
 ||niwooghu.com^
 ||node.juve.de^
 ||noobpool.com^
-||nordpane.xyz^
 ||northstar.cr^
 ||notebc.space^
 ||nourpool.net^
@@ -13719,7 +13718,6 @@
 ||moonbit.co.in^
 ||moonypool.com^
 ||moorshoes.com^
-||moosemist.com^
 ||more.boxxi.cz^
 ||morefolks.com^
 ||morelo.ct8.pl^
@@ -21285,7 +21283,6 @@
 ||sga2frwjjh.com^
 ||sgjewpnite.com^
 ||sgmt.phedra.ai^
-||sgqfzdhkuj.com^
 ||sgtm.accura.dk^
 ||sgtm.aestec.nl^
 ||sgtm.ajen.care^
@@ -22528,7 +22525,6 @@
 ||subseacare.com^
 ||sugarchain.org^
 ||sumo.floot.com^
-||sunnylinen.biz^
 ||superonex.buzz^
 ||supersonic.com^
 ||superup322.com^
@@ -34118,7 +34114,6 @@
 ||gearmantacts.com^
 ||geekbackyard.com^
 |gemini.yahoo.com^
-||geminiunix.click^
 ||generalprose.com^
 ||genomicswire.com^
 ||genova.gas-up.it^
@@ -43195,7 +43190,6 @@
 ||f-g-l-j.22yy6.com^
 ||f.lumilifemed.com^
 ||f.majestically.nl^
-||fabulouskoala.com^
 ||fabulouspanda.com^
 ||facesnotebook.com^
 ||faciliatemate.com^
@@ -54163,7 +54157,6 @@
 ||grotesquestate.pro^
 ||grotzenzelotic.com^
 ||grou.aerodrums.com^
-||grouchy-formal.pro^
 ||grow.dispo-seo.com^
 ||grow.powerstep.com^
 ||growth-channel.net^
@@ -56919,7 +56912,6 @@
 ||nmrjjqoczdaus.site^
 ||nmtgzgkehuylt.site^
 ||nmyzjgckpficy.site^
-||nmzvzncracksu.site^
 ||nnakbqdeqeqyv.site^
 ||nnfjh.nuzzle60.com^
 ||nnkeoi.timarco.com^
@@ -61361,7 +61353,6 @@
 ||tv.sunpowerled.com^
 ||tvbgd.drinkag1.com^
 ||tvuaeb.taqi.com.br^
-||tvvrigufsfopf.site^
 ||tw.chartmystic.com^
 ||twigcrucialpal.com^
 ||twiningwastes.cyou^
@@ -61995,7 +61986,6 @@
 ||xahvk.osseforth.nl^
 ||xanthanraison.rest^
 ||xatrglejousfq.site^
-||xbclrxnhhcqfk.site^
 ||xbicavoljndpx.site^
 ||xbleox.merryat.com^
 ||xbmszapvtsaqz.site^
@@ -62033,7 +62023,6 @@
 ||xkdkmmoq.a2zev.com^
 ||xkgtxj.edomator.pl^
 ||xktioeceokipr.site^
-||xktsgscbvsxup.site^
 ||xlbss.babymori.com^
 ||xlccdocnjmvfb.site^
 ||xldnzg.trendhim.de^
@@ -64848,7 +64837,6 @@
 ||fgmbp.txfowlers.com^
 ||fgoqsacvuitcn.space^
 ||fgujp.whataroom.com^
-||fgxpappgwtotp.space^
 ||fgyarrbhpgyad.space^
 ||fhdnds.mrmarvis.com^
 ||fhkdfjqxhuzzd.space^
@@ -68255,7 +68243,6 @@
 ||otracks.workday.com^
 ||otuumq.manyavar.com^
 ||oud.perfumestime.sa^
-||ouejegndbnufw.space^
 ||oujaakdigunqy.space^
 ||oustingprobabl.cyou^
 ||outboretaenite.cyou^
@@ -72867,7 +72854,6 @@
 ||xaopakrqjqnkk.space^
 ||xasuzvoqreybj.space^
 ||xauxpvmriexkj.space^
-||xbqpvtqylfpwy.space^
 ||xbylfjliltytf.space^
 ||xccgwcsshrmrg.space^
 ||xdcpfs.shopdoen.com^
@@ -77962,7 +77948,6 @@
 ||lt.rempire-media.com^
 ||ltcmak.alodokter.com^
 ||ltdcef.mclanee.co.kr^
-||ltkygnmqduzjy.online^
 ||lubexonerjerican.cfd^
 ||lujcig.modaforyou.pl^
 ||luka.plutopillow.com^
@@ -83056,7 +83041,6 @@
 ||vnfcg.maxandlily.com^
 ||vnl1.voyage-prive.nl^
 ||vnnckm.report.clinic^
-||vnpouqcfljtds.online^
 ||vofbacdchrhcl.online^
 ||vofufghi.parforte.ro^
 ||vole.nettskaperne.no^
@@ -83303,7 +83287,6 @@
 ||wyb.lavitafacile.com^
 ||wyb.nekomania.com.br^
 ||wyb.popozudas.com.co^
-||wyggfuwovywst.online^
 ||wykwiv.rehabmart.com^
 ||wynvpuollzthr.online^
 ||wypxt.vitamintree.ca^
@@ -83450,7 +83433,6 @@
 ||youstarsbuilding.com^
 ||yplpqzdwawqxt.online^
 ||ypyryrauhherr.online^
-||yqcsxbtjfqldn.online^
 ||yqdrqodsptkpq.online^
 ||yqhzzrmwbdgxo.online^
 ||yqksxb.nicebeauty.se^
@@ -84554,7 +84536,6 @@
 ||bjtag.littlespoon.com^
 ||bkktiaicogjrk.website^
 ||bkprmw.ironyporno.com^
-||bkqnrhgwrzcwi.website^
 ||bkshpsst.bookshop.org^
 ||blacknose.floks.co.uk^
 ||blahlivedsnowdrop.com^
@@ -88361,7 +88342,6 @@
 ||matomo.vreaupermis.eu^
 ||matomo2.site.supplies^
 ||matsubun.matsubun.com^
-||mavinepheticarab.cyou^
 ||mbbcwd.airtransat.com^
 ||mbmperdtymzae.website^
 ||mbox3.offermatica.com^
@@ -93350,7 +93330,6 @@
 ||xuj.ruedesplantes.com^
 ||xumquq.matfashion.com^
 ||xupancnosdncb.website^
-||xvetkymbaodmy.website^
 ||xvjucbuxxddal.website^
 ||xvpmuzwizasip.website^
 ||xvwwk.peachslices.com^
@@ -112399,7 +112378,6 @@
 ||gyvlgl.sportitude.com.au^
 ||h5car21.net.jumia.com.gh^
 ||h5collector.miyoushe.com^
-||h9wf5rpufrml9gufpic.rest^
 ||haakz.shopaspengreen.com^
 ||haktrs.nationalpen.co.uk^
 ||harvester.cms.markiza.sk^
@@ -128388,7 +128366,6 @@
 ||tyjspv.bakalavr-magistr.ru^
 ||tykqtr.clubemarisol.com.br^
 ||tyvuwf.lameteoagricole.net^
-||u4k77pbxl14be7ioitfx2z.cfd^
 ||u654.santacruzsentinel.com^
 ||uat-scanner-link.covve.com^
 ||uatshare.entertainment.com^

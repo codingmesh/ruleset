@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Reject Extra
-# Last Updated: 2026-12-02T17:27:51.527Z
-# Size: 95480
+# Last Updated: 2026-12-02T17:35:19.335Z
+# Size: 95503
 # License: AGPL 3.0
 # Homepage: https://codingmesh.github.io/ruleset/
 # GitHub: https://github.com/codingmesh/rulemesh
@@ -33,7 +33,7 @@
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-notifications.txt
 #   - https://urlhaus-filter.pages.dev/urlhaus-filter-domains-online.txt
 #
-# $content-hash-v1$:Xc-35qSG--B-3p6VNO5q7TQN8AqbFoJGyQWoyntfEzg$
+# $content-hash-v1$:gEv3EdB2DKIeyuWuhDPR_v762uN6ycM5pOKAHtzWZLs$
 #########################################
 ruleset.marker.rulemesh.invalid
 +.4.fo
@@ -15326,6 +15326,7 @@ ruleset.marker.rulemesh.invalid
 +.noa-eden.com
 +.nodegoai.com
 +.noobpool.com
++.nordpane.xyz
 +.nosdeoirs.fr
 +.noshhaha.com
 +.notebc.space
@@ -21245,6 +21246,7 @@ scx.ddns.net
 +.moodoo.com.cn
 +.moonbit.co.in
 +.moonypool.com
++.moosemist.com
 +.morelo.ct8.pl
 +.morganbank.pw
 +.mortypush.com
@@ -30223,6 +30225,7 @@ scx.ddns.net
 +.sfgsflidbq.com
 +.sfp.intuit.com
 +.sgeiruehou.cfd
++.sgqfzdhkuj.com
 +.shackapple.com
 +.shaftsdout.cfd
 +.shakytaste.com
@@ -30565,6 +30568,7 @@ scx.ddns.net
 +.sumatrapdf.org
 +.sun-inet.or.jp
 +.sunblock65.com
++.sunnylinen.biz
 +.sunnys-day.net
 +.sunnysales.biz
 +.sunnyshore.xyz
@@ -40579,6 +40583,7 @@ scx.ddns.net
 +.gdpr.api.bcdn.jp
 +.geerahyasmak.cfd
 +.geestsfigaro.com
++.geminiunix.click
 +.genepiphytol.cfd
 +.generation74.com
 +.genesismedia.com
@@ -46311,6 +46316,7 @@ scx.ddns.net
 +.f.saintjohnpc.org
 +.f.treeview.studio
 +.fablewoodland.com
++.fabulouskoala.com
 +.fabulouspanda.com
 +.facemanaorist.com
 +.faciendfauna.cyou
@@ -53242,6 +53248,7 @@ bowserlab.ddns.net
 +.grivoisauncel.qpon
 +.grnvvxcjpbokg.site
 +.grocerobelize.qpon
++.grouchy-formal.pro
 +.growing-living.pro
 +.growthbuilder.name
 +.grqrkjxpltwso.site
@@ -55435,6 +55442,7 @@ bowserlab.ddns.net
 +.nmodmlsmevxng.site
 +.nmunljgekpsrj.site
 +.nmxefyqfkjemw.site
++.nmzvzncracksu.site
 +.nndsqdjpcrhan.site
 +.nnidobzroskbh.site
 +.nnlsolccybrzf.site
@@ -58232,6 +58240,7 @@ oceansail.ddns.net
 +.tvbtatpjrhsqj.site
 +.tveqhumchchvr.site
 +.tvnnumvfmrshrn.com
++.tvvrigufsfopf.site
 +.tvyaxsazuceik.site
 +.twasmerelyhers.com
 +.twcouponcenter.com
@@ -59102,6 +59111,7 @@ oceansail.ddns.net
 +.xaqupdaoztcwz.site
 +.xatsjwiuwtgkm.site
 +.xaxokpulmicmv.site
++.xbclrxnhhcqfk.site
 +.xbfrpgihdenhl.site
 +.xbfyqpnfrissi.site
 +.xbkcaouzpdgpb.site
@@ -59192,6 +59202,7 @@ oceansail.ddns.net
 +.xkopvesrnertg.site
 +.xkovtgxuynjef.site
 +.xkrihxceguhfe.site
++.xktsgscbvsxup.site
 +.xkuxohmppjzjo.site
 +.xkxxrdeuknhvz.site
 +.xlcdasucgbvqh.site
@@ -61914,6 +61925,7 @@ eu-ubqpool.ddns.net
 +.fghpitdrwjbbr.space
 +.fghwqfybjktvq.space
 +.fgnvnqsoqehlp.space
++.fgxpappgwtotp.space
 +.fgxsmuyzcrshu.space
 +.fgxuxjsfbhhnd.space
 +.fgyhvzvoxlyvs.space
@@ -64315,6 +64327,7 @@ eu-ubqpool.ddns.net
 +.otwxrrncagpdp.space
 +.oubjioinzrpre.space
 +.oucdafmfbalfh.space
++.ouejegndbnufw.space
 +.ouepihbzwdvrj.space
 +.ougmxykcrtaud.space
 +.ouiiadyzaieqx.space
@@ -67122,6 +67135,7 @@ vbk-reb0rn.ddns.net
 +.xbfoaninfgolq.space
 +.xbiywrtuqbels.space
 +.xbntrnsfgmhiw.space
++.xbqpvtqylfpwy.space
 +.xccntpclgxpkn.space
 +.xceehglvudviv.space
 +.xcgqfltvwjepr.space
@@ -71049,6 +71063,7 @@ eu-nilupool.ddns.net
 +.ltackvyticqaq.online
 +.ltelantzxhyhr.online
 +.lthglhksymoun.online
++.ltkygnmqduzjy.online
 +.ltssbgqqrivtk.online
 +.ltxup.sumupstore.com
 +.luck.makemelucky.com
@@ -73837,6 +73852,7 @@ eu-nilupool.ddns.net
 +.vnfmgenxtrmcv.online
 +.vnjazjelnhbjq.online
 +.vnkpcielaguki.online
++.vnpouqcfljtds.online
 +.vnvklhydurflj.online
 +.vnvsjeatstriv.online
 +.vnxfggfffjcvp.online
@@ -74128,6 +74144,7 @@ eu-nilupool.ddns.net
 +.wxtldkydabpmz.online
 +.wxuvtikeawhip.online
 +.wydfijcumyzxv.online
++.wyggfuwovywst.online
 +.wyjvdqyexgomq.online
 +.wynskutmbuyie.online
 +.wyrkxpdolvfeh.online
@@ -74387,6 +74404,7 @@ eu-nilupool.ddns.net
 +.yptolkbcxepbh.online
 +.ypztqlsweclfp.online
 +.yqbbainsbsqmb.online
++.yqcsxbtjfqldn.online
 +.yqodrnkoyvkal.online
 +.yqopmxeyoaveu.online
 +.yqqgdgdphyqqn.online
@@ -75113,6 +75131,7 @@ eu-nilupool.ddns.net
 +.bklihaatruags.website
 +.bkmmafrixfake.website
 +.bkobvbznffrqy.website
++.bkqnrhgwrzcwi.website
 +.bkqodnnsomnon.website
 +.blacklivesmatter1.org
 +.blamelessopposite.com
@@ -77221,6 +77240,7 @@ eu-nilupool.ddns.net
 +.matrimonyfeudboss.com
 +.matshernantgedds.cyou
 +.matterssharplyraw.com
++.mavinepheticarab.cyou
 +.mawpsortingcuffs.qpon
 +.maxads.ruralpress.com
 +.maxhicihkgeva.website
@@ -79492,6 +79512,7 @@ eu-nilupool.ddns.net
 +.xusqqicassjoh.website
 +.xuxtzbczsxcrs.website
 +.xvbqcjcztyipn.website
++.xvetkymbaodmy.website
 +.xvf.reelanalytics.net
 +.xvfihpbojtftl.website
 +.xviggvimgldin.website
@@ -85207,6 +85228,7 @@ openburstpool.ddns.net
 +.gymshark-southafrica.com
 +.gymsharkunitedstates.com
 +.h-afnetwww.adshuffle.com
++.h9wf5rpufrml9gufpic.rest
 +.hacktaikhoanfacebook.com
 +.hamletuponcontribute.com
 +.hamsterregisterlater.com
@@ -89536,6 +89558,7 @@ mgepodownload.mediatek.com
 +.twinabonnementoutburst.com
 +.tx.suncoastcreditunion.com
 +.typicallycompoundgaunt.com
++.u4k77pbxl14be7ioitfx2z.cfd
 +.ufc.vanguardinvestor.co.uk
 +.ukgzcfbt3mcb2yykcx2km1.cfd
 +.umami.nordiskehandel.cloud

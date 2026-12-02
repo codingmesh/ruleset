@@ -1,7 +1,7 @@
 #########################################
 # RuleMesh Ruleset - copilot
-# Last Updated: 2026-12-02T17:27:51.774Z
-# Size: 9
+# Last Updated: 2026-12-02T17:35:19.604Z
+# Size: 11
 # License: AGPL 3.0
 # Homepage: https://codingmesh.github.io/ruleset/
 # GitHub: https://github.com/codingmesh/rulemesh
@@ -10,9 +10,11 @@
 # Synced from MetaCubeX/meta-rules-dat@83c8208bdfae92b1caaa29745f51f233b6f1847e.
 # Provenance and license details: https://github.com/codingmesh/rulemesh/blob/main/THIRD_PARTY_NOTICES.md
 #
-# $content-hash-v1$:FJV9Xsoe5znSsCWKsHLqjRg3eTOvZmg2B0lOUF2j7AU$
+# $content-hash-v1$:dXU8_tVt0WFPs6xNrTi6YRld6WFvww5BiuHy4Sv3T68$
 #########################################
 ruleset.marker.rulemesh.invalid
++.copilot.com
++.copilot-stg.com
 +.githubcopilot.com
 +.copilot.microsoft.com
 +.copilot.cloud.microsoft

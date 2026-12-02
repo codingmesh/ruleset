@@ -529,13 +529,6 @@ rule-providers:
     url: https://codingmesh.github.io/ruleset/Clash/domainset/developer.txt
     path: ./rulemesh/rulemesh-domainset-developer.txt
     interval: 86400
-  rulemesh-domainset-steam-cn:
-    type: http
-    behavior: domain
-    format: text
-    url: https://codingmesh.github.io/ruleset/Clash/domainset/steam-cn.txt
-    path: ./rulemesh/rulemesh-domainset-steam-cn.txt
-    interval: 86400
   rulemesh-domainset-game-download:
     type: http
     behavior: domain
@@ -549,6 +542,13 @@ rule-providers:
     format: text
     url: https://codingmesh.github.io/ruleset/Clash/domainset/game-downloads.txt
     path: ./rulemesh/rulemesh-domainset-game-downloads.txt
+    interval: 86400
+  rulemesh-domainset-steam-cn:
+    type: http
+    behavior: domain
+    format: text
+    url: https://codingmesh.github.io/ruleset/Clash/domainset/steam-cn.txt
+    path: ./rulemesh/rulemesh-domainset-steam-cn.txt
     interval: 86400
   rulemesh-domainset-steam:
     type: http
@@ -1020,9 +1020,9 @@ rules:
   - RULE-SET,rulemesh-domainset-gitlab,RuleMesh-developer
   - RULE-SET,rulemesh-domainset-jetbrains,RuleMesh-developer
   - RULE-SET,rulemesh-domainset-developer,RuleMesh-developer
-  - RULE-SET,rulemesh-domainset-steam-cn,RuleMesh-china
   - RULE-SET,rulemesh-domainset-game-download,RuleMesh-downloads
   - RULE-SET,rulemesh-domainset-game-downloads,RuleMesh-downloads
+  - RULE-SET,rulemesh-domainset-steam-cn,RuleMesh-china
   - RULE-SET,rulemesh-domainset-steam,RuleMesh-games
   - RULE-SET,rulemesh-domainset-epic-games,RuleMesh-games
   - RULE-SET,rulemesh-domainset-playstation,RuleMesh-games

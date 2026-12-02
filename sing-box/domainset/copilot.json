@@ -12,6 +12,8 @@
       ],
       "domain_suffix": [
         "ruleset.marker.rulemesh.invalid",
+        "copilot.com",
+        "copilot-stg.com",
         "githubcopilot.com",
         "copilot.microsoft.com",
         "copilot.cloud.microsoft"
