@@ -10,7 +10,12 @@
         "copilotprodattachments.blob.core.windows.net",
         "copilot-telemetry-service.githubusercontent.com"
       ],
-      "domain_suffix": ["ruleset.marker.rulemesh.invalid", "githubcopilot.com"]
+      "domain_suffix": [
+        "ruleset.marker.rulemesh.invalid",
+        "githubcopilot.com",
+        "copilot.microsoft.com",
+        "copilot.cloud.microsoft"
+      ]
     }
   ]
 }

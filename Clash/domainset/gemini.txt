@@ -1,7 +1,7 @@
 #########################################
 # RuleMesh Ruleset - gemini
-# Last Updated: 2026-10-12T19:17:20.538Z
-# Size: 47
+# Last Updated: 2026-12-02T17:27:51.841Z
+# Size: 51
 # License: AGPL 3.0
 # Homepage: https://codingmesh.github.io/ruleset/
 # GitHub: https://github.com/codingmesh/rulemesh
@@ -10,9 +10,10 @@
 # Synced from MetaCubeX/meta-rules-dat@83c8208bdfae92b1caaa29745f51f233b6f1847e.
 # Provenance and license details: https://github.com/codingmesh/rulemesh/blob/main/THIRD_PARTY_NOTICES.md
 #
-# $content-hash-v1$:tIGtBbR6CxgiRaAvYoEgqHHNp7Pzfc0hZnLtyXCKG58$
+# $content-hash-v1$:Ftb5q7USJohlpxed3W1vac6txWhPRvvDxDkVA_Dn0Xw$
 #########################################
 ruleset.marker.rulemesh.invalid
++.gemma.ai
 +.ai.studio
 +.flow.google
 +.labs.google
@@ -54,9 +55,12 @@ geminiweb-pa.clients.google.com
 +.robinfrontend-pa.googleapis.com
 geminiweb-pa.clients6.google.com
 alkalicore-pa.clients6.google.com
+appsgenaiserver-pa.googleapis.com
 daily-cloudcode-pa.googleapis.com
 +.generativelanguage.googleapis.com
 +.proactivebackend-pa.googleapis.com
+appsgenaiserver-pa.clients.google.com
+appsgenaiserver-pa.clients6.google.com
 alkalimakersuite-pa.clients6.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 ################## EOF ##################

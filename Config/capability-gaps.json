@@ -130,6 +130,172 @@
         ]
       },
       {
+        "category": "stream",
+        "partition": "non_ip",
+        "type": "USER-AGENT",
+        "count": 49,
+        "examples": [
+          "AbemaTV*",
+          "InstantVideo.US*",
+          "Prime Video*"
+        ],
+        "origins": [
+          {
+            "file": "generated:stream",
+            "line": 17,
+            "text": "USER-AGENT,AbemaTV*"
+          },
+          {
+            "file": "generated:stream",
+            "line": 44,
+            "text": "USER-AGENT,InstantVideo.US*"
+          },
+          {
+            "file": "generated:stream",
+            "line": 45,
+            "text": "USER-AGENT,Prime Video*"
+          }
+        ]
+      },
+      {
+        "category": "stream_us",
+        "partition": "non_ip",
+        "type": "USER-AGENT",
+        "count": 9,
+        "examples": [
+          "FOX NOW*",
+          "FOXPlus*",
+          "Hulu*"
+        ],
+        "origins": [
+          {
+            "file": "generated:stream_us",
+            "line": 4,
+            "text": "USER-AGENT,FOX NOW*"
+          },
+          {
+            "file": "generated:stream_us",
+            "line": 9,
+            "text": "USER-AGENT,FOXPlus*"
+          },
+          {
+            "file": "generated:stream_us",
+            "line": 15,
+            "text": "USER-AGENT,Hulu*"
+          }
+        ]
+      },
+      {
+        "category": "stream_eu",
+        "partition": "non_ip",
+        "type": "USER-AGENT",
+        "count": 2,
+        "examples": [
+          "ITV_Player*",
+          "BBCiPlayer*"
+        ],
+        "origins": [
+          {
+            "file": "generated:stream_eu",
+            "line": 3,
+            "text": "USER-AGENT,ITV_Player*"
+          },
+          {
+            "file": "generated:stream_eu",
+            "line": 10,
+            "text": "USER-AGENT,BBCiPlayer*"
+          }
+        ]
+      },
+      {
+        "category": "stream_hk",
+        "partition": "non_ip",
+        "type": "USER-AGENT",
+        "count": 2,
+        "examples": [
+          "Viu*",
+          "mytv*"
+        ],
+        "origins": [
+          {
+            "file": "generated:stream_hk",
+            "line": 13,
+            "text": "USER-AGENT,Viu*"
+          },
+          {
+            "file": "generated:stream_hk",
+            "line": 17,
+            "text": "USER-AGENT,mytv*"
+          }
+        ]
+      },
+      {
+        "category": "stream_tw",
+        "partition": "non_ip",
+        "type": "USER-AGENT",
+        "count": 4,
+        "examples": [
+          "com.kktv.ios.kktv*",
+          "KKTV*",
+          "LINE TV*"
+        ],
+        "origins": [
+          {
+            "file": "generated:stream_tw",
+            "line": 4,
+            "text": "USER-AGENT,com.kktv.ios.kktv*"
+          },
+          {
+            "file": "generated:stream_tw",
+            "line": 5,
+            "text": "USER-AGENT,KKTV*"
+          },
+          {
+            "file": "generated:stream_tw",
+            "line": 14,
+            "text": "USER-AGENT,LINE TV*"
+          }
+        ]
+      },
+      {
+        "category": "stream_jp",
+        "partition": "non_ip",
+        "type": "USER-AGENT",
+        "count": 2,
+        "examples": [
+          "AbemaTV*",
+          "Niconico*"
+        ],
+        "origins": [
+          {
+            "file": "generated:stream_jp",
+            "line": 18,
+            "text": "USER-AGENT,AbemaTV*"
+          },
+          {
+            "file": "generated:stream_jp",
+            "line": 23,
+            "text": "USER-AGENT,Niconico*"
+          }
+        ]
+      },
+      {
+        "category": "stream_kr",
+        "partition": "non_ip",
+        "type": "USER-AGENT",
+        "count": 1,
+        "examples": [
+          "Naver TV*"
+        ],
+        "origins": [
+          {
+            "file": "generated:stream_kr",
+            "line": 1,
+            "text": "USER-AGENT,Naver TV*"
+          }
+        ]
+      },
+      {
         "category": "download",
         "partition": "non_ip",
         "type": "URL-REGEX",
@@ -270,172 +436,6 @@
             "file": "Source/non_ip/sogouinput.conf",
             "line": 8,
             "text": "USER-AGENT,com.sogou.sogouinput.BaseKeyboard"
-          }
-        ]
-      },
-      {
-        "category": "stream",
-        "partition": "non_ip",
-        "type": "USER-AGENT",
-        "count": 49,
-        "examples": [
-          "AbemaTV*",
-          "InstantVideo.US*",
-          "Prime Video*"
-        ],
-        "origins": [
-          {
-            "file": "generated:stream",
-            "line": 17,
-            "text": "USER-AGENT,AbemaTV*"
-          },
-          {
-            "file": "generated:stream",
-            "line": 44,
-            "text": "USER-AGENT,InstantVideo.US*"
-          },
-          {
-            "file": "generated:stream",
-            "line": 45,
-            "text": "USER-AGENT,Prime Video*"
-          }
-        ]
-      },
-      {
-        "category": "stream_eu",
-        "partition": "non_ip",
-        "type": "USER-AGENT",
-        "count": 2,
-        "examples": [
-          "ITV_Player*",
-          "BBCiPlayer*"
-        ],
-        "origins": [
-          {
-            "file": "generated:stream_eu",
-            "line": 3,
-            "text": "USER-AGENT,ITV_Player*"
-          },
-          {
-            "file": "generated:stream_eu",
-            "line": 10,
-            "text": "USER-AGENT,BBCiPlayer*"
-          }
-        ]
-      },
-      {
-        "category": "stream_hk",
-        "partition": "non_ip",
-        "type": "USER-AGENT",
-        "count": 2,
-        "examples": [
-          "Viu*",
-          "mytv*"
-        ],
-        "origins": [
-          {
-            "file": "generated:stream_hk",
-            "line": 13,
-            "text": "USER-AGENT,Viu*"
-          },
-          {
-            "file": "generated:stream_hk",
-            "line": 17,
-            "text": "USER-AGENT,mytv*"
-          }
-        ]
-      },
-      {
-        "category": "stream_jp",
-        "partition": "non_ip",
-        "type": "USER-AGENT",
-        "count": 2,
-        "examples": [
-          "AbemaTV*",
-          "Niconico*"
-        ],
-        "origins": [
-          {
-            "file": "generated:stream_jp",
-            "line": 18,
-            "text": "USER-AGENT,AbemaTV*"
-          },
-          {
-            "file": "generated:stream_jp",
-            "line": 23,
-            "text": "USER-AGENT,Niconico*"
-          }
-        ]
-      },
-      {
-        "category": "stream_kr",
-        "partition": "non_ip",
-        "type": "USER-AGENT",
-        "count": 1,
-        "examples": [
-          "Naver TV*"
-        ],
-        "origins": [
-          {
-            "file": "generated:stream_kr",
-            "line": 1,
-            "text": "USER-AGENT,Naver TV*"
-          }
-        ]
-      },
-      {
-        "category": "stream_tw",
-        "partition": "non_ip",
-        "type": "USER-AGENT",
-        "count": 4,
-        "examples": [
-          "com.kktv.ios.kktv*",
-          "KKTV*",
-          "LINE TV*"
-        ],
-        "origins": [
-          {
-            "file": "generated:stream_tw",
-            "line": 4,
-            "text": "USER-AGENT,com.kktv.ios.kktv*"
-          },
-          {
-            "file": "generated:stream_tw",
-            "line": 5,
-            "text": "USER-AGENT,KKTV*"
-          },
-          {
-            "file": "generated:stream_tw",
-            "line": 14,
-            "text": "USER-AGENT,LINE TV*"
-          }
-        ]
-      },
-      {
-        "category": "stream_us",
-        "partition": "non_ip",
-        "type": "USER-AGENT",
-        "count": 9,
-        "examples": [
-          "FOX NOW*",
-          "FOXPlus*",
-          "Hulu*"
-        ],
-        "origins": [
-          {
-            "file": "generated:stream_us",
-            "line": 4,
-            "text": "USER-AGENT,FOX NOW*"
-          },
-          {
-            "file": "generated:stream_us",
-            "line": 9,
-            "text": "USER-AGENT,FOXPlus*"
-          },
-          {
-            "file": "generated:stream_us",
-            "line": 15,
-            "text": "USER-AGENT,Hulu*"
           }
         ]
       },
@@ -610,6 +610,172 @@
         ]
       },
       {
+        "category": "stream",
+        "partition": "non_ip",
+        "type": "USER-AGENT",
+        "count": 49,
+        "examples": [
+          "AbemaTV*",
+          "InstantVideo.US*",
+          "Prime Video*"
+        ],
+        "origins": [
+          {
+            "file": "generated:stream",
+            "line": 17,
+            "text": "USER-AGENT,AbemaTV*"
+          },
+          {
+            "file": "generated:stream",
+            "line": 44,
+            "text": "USER-AGENT,InstantVideo.US*"
+          },
+          {
+            "file": "generated:stream",
+            "line": 45,
+            "text": "USER-AGENT,Prime Video*"
+          }
+        ]
+      },
+      {
+        "category": "stream_us",
+        "partition": "non_ip",
+        "type": "USER-AGENT",
+        "count": 9,
+        "examples": [
+          "FOX NOW*",
+          "FOXPlus*",
+          "Hulu*"
+        ],
+        "origins": [
+          {
+            "file": "generated:stream_us",
+            "line": 4,
+            "text": "USER-AGENT,FOX NOW*"
+          },
+          {
+            "file": "generated:stream_us",
+            "line": 9,
+            "text": "USER-AGENT,FOXPlus*"
+          },
+          {
+            "file": "generated:stream_us",
+            "line": 15,
+            "text": "USER-AGENT,Hulu*"
+          }
+        ]
+      },
+      {
+        "category": "stream_eu",
+        "partition": "non_ip",
+        "type": "USER-AGENT",
+        "count": 2,
+        "examples": [
+          "ITV_Player*",
+          "BBCiPlayer*"
+        ],
+        "origins": [
+          {
+            "file": "generated:stream_eu",
+            "line": 3,
+            "text": "USER-AGENT,ITV_Player*"
+          },
+          {
+            "file": "generated:stream_eu",
+            "line": 10,
+            "text": "USER-AGENT,BBCiPlayer*"
+          }
+        ]
+      },
+      {
+        "category": "stream_hk",
+        "partition": "non_ip",
+        "type": "USER-AGENT",
+        "count": 2,
+        "examples": [
+          "Viu*",
+          "mytv*"
+        ],
+        "origins": [
+          {
+            "file": "generated:stream_hk",
+            "line": 13,
+            "text": "USER-AGENT,Viu*"
+          },
+          {
+            "file": "generated:stream_hk",
+            "line": 17,
+            "text": "USER-AGENT,mytv*"
+          }
+        ]
+      },
+      {
+        "category": "stream_tw",
+        "partition": "non_ip",
+        "type": "USER-AGENT",
+        "count": 4,
+        "examples": [
+          "com.kktv.ios.kktv*",
+          "KKTV*",
+          "LINE TV*"
+        ],
+        "origins": [
+          {
+            "file": "generated:stream_tw",
+            "line": 4,
+            "text": "USER-AGENT,com.kktv.ios.kktv*"
+          },
+          {
+            "file": "generated:stream_tw",
+            "line": 5,
+            "text": "USER-AGENT,KKTV*"
+          },
+          {
+            "file": "generated:stream_tw",
+            "line": 14,
+            "text": "USER-AGENT,LINE TV*"
+          }
+        ]
+      },
+      {
+        "category": "stream_jp",
+        "partition": "non_ip",
+        "type": "USER-AGENT",
+        "count": 2,
+        "examples": [
+          "AbemaTV*",
+          "Niconico*"
+        ],
+        "origins": [
+          {
+            "file": "generated:stream_jp",
+            "line": 18,
+            "text": "USER-AGENT,AbemaTV*"
+          },
+          {
+            "file": "generated:stream_jp",
+            "line": 23,
+            "text": "USER-AGENT,Niconico*"
+          }
+        ]
+      },
+      {
+        "category": "stream_kr",
+        "partition": "non_ip",
+        "type": "USER-AGENT",
+        "count": 1,
+        "examples": [
+          "Naver TV*"
+        ],
+        "origins": [
+          {
+            "file": "generated:stream_kr",
+            "line": 1,
+            "text": "USER-AGENT,Naver TV*"
+          }
+        ]
+      },
+      {
         "category": "download",
         "partition": "non_ip",
         "type": "URL-REGEX",
@@ -750,172 +916,6 @@
             "file": "Source/non_ip/sogouinput.conf",
             "line": 8,
             "text": "USER-AGENT,com.sogou.sogouinput.BaseKeyboard"
-          }
-        ]
-      },
-      {
-        "category": "stream",
-        "partition": "non_ip",
-        "type": "USER-AGENT",
-        "count": 49,
-        "examples": [
-          "AbemaTV*",
-          "InstantVideo.US*",
-          "Prime Video*"
-        ],
-        "origins": [
-          {
-            "file": "generated:stream",
-            "line": 17,
-            "text": "USER-AGENT,AbemaTV*"
-          },
-          {
-            "file": "generated:stream",
-            "line": 44,
-            "text": "USER-AGENT,InstantVideo.US*"
-          },
-          {
-            "file": "generated:stream",
-            "line": 45,
-            "text": "USER-AGENT,Prime Video*"
-          }
-        ]
-      },
-      {
-        "category": "stream_eu",
-        "partition": "non_ip",
-        "type": "USER-AGENT",
-        "count": 2,
-        "examples": [
-          "ITV_Player*",
-          "BBCiPlayer*"
-        ],
-        "origins": [
-          {
-            "file": "generated:stream_eu",
-            "line": 3,
-            "text": "USER-AGENT,ITV_Player*"
-          },
-          {
-            "file": "generated:stream_eu",
-            "line": 10,
-            "text": "USER-AGENT,BBCiPlayer*"
-          }
-        ]
-      },
-      {
-        "category": "stream_hk",
-        "partition": "non_ip",
-        "type": "USER-AGENT",
-        "count": 2,
-        "examples": [
-          "Viu*",
-          "mytv*"
-        ],
-        "origins": [
-          {
-            "file": "generated:stream_hk",
-            "line": 13,
-            "text": "USER-AGENT,Viu*"
-          },
-          {
-            "file": "generated:stream_hk",
-            "line": 17,
-            "text": "USER-AGENT,mytv*"
-          }
-        ]
-      },
-      {
-        "category": "stream_jp",
-        "partition": "non_ip",
-        "type": "USER-AGENT",
-        "count": 2,
-        "examples": [
-          "AbemaTV*",
-          "Niconico*"
-        ],
-        "origins": [
-          {
-            "file": "generated:stream_jp",
-            "line": 18,
-            "text": "USER-AGENT,AbemaTV*"
-          },
-          {
-            "file": "generated:stream_jp",
-            "line": 23,
-            "text": "USER-AGENT,Niconico*"
-          }
-        ]
-      },
-      {
-        "category": "stream_kr",
-        "partition": "non_ip",
-        "type": "USER-AGENT",
-        "count": 1,
-        "examples": [
-          "Naver TV*"
-        ],
-        "origins": [
-          {
-            "file": "generated:stream_kr",
-            "line": 1,
-            "text": "USER-AGENT,Naver TV*"
-          }
-        ]
-      },
-      {
-        "category": "stream_tw",
-        "partition": "non_ip",
-        "type": "USER-AGENT",
-        "count": 4,
-        "examples": [
-          "com.kktv.ios.kktv*",
-          "KKTV*",
-          "LINE TV*"
-        ],
-        "origins": [
-          {
-            "file": "generated:stream_tw",
-            "line": 4,
-            "text": "USER-AGENT,com.kktv.ios.kktv*"
-          },
-          {
-            "file": "generated:stream_tw",
-            "line": 5,
-            "text": "USER-AGENT,KKTV*"
-          },
-          {
-            "file": "generated:stream_tw",
-            "line": 14,
-            "text": "USER-AGENT,LINE TV*"
-          }
-        ]
-      },
-      {
-        "category": "stream_us",
-        "partition": "non_ip",
-        "type": "USER-AGENT",
-        "count": 9,
-        "examples": [
-          "FOX NOW*",
-          "FOXPlus*",
-          "Hulu*"
-        ],
-        "origins": [
-          {
-            "file": "generated:stream_us",
-            "line": 4,
-            "text": "USER-AGENT,FOX NOW*"
-          },
-          {
-            "file": "generated:stream_us",
-            "line": 9,
-            "text": "USER-AGENT,FOXPlus*"
-          },
-          {
-            "file": "generated:stream_us",
-            "line": 15,
-            "text": "USER-AGENT,Hulu*"
           }
         ]
       },

@@ -4,9 +4,11 @@
     {
       "domain": [
         "ruleset.marker.rulemesh.invalid",
+        "cdn.openaimerge.com",
         "openaicom.imgix.net",
         "openai.qualtrics.com",
         "o33249.ingest.sentry.io",
+        "o33249.ingest.us.sentry.io",
         "browser-intake-datadoghq.com",
         "openaiapi-site.azureedge.net",
         "openaiassets.blob.core.windows.net",
@@ -20,6 +22,7 @@
         "sora.com",
         "crixet.com",
         "openai.com",
+        "openai.org",
         "chatgpt.com",
         "chatgpt.site",
         "oaistatic.com",

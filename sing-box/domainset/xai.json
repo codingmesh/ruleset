@@ -3,7 +3,14 @@
   "rules": [
     {
       "domain": ["ruleset.marker.rulemesh.invalid"],
-      "domain_suffix": ["ruleset.marker.rulemesh.invalid", "x.ai", "grok.com", "grok.x.com", "grokipedia.com"]
+      "domain_suffix": [
+        "ruleset.marker.rulemesh.invalid",
+        "x.ai",
+        "grok.com",
+        "grok.x.com",
+        "grokbot.com",
+        "grokipedia.com"
+      ]
     }
   ]
 }

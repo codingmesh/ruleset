@@ -36,10 +36,59 @@ proxy-groups:
       - RuleMesh-Nodes
       - DIRECT
       - REPLACE-ME
+  - name: RuleMesh-grok
+    type: select
+    proxies:
+      - RuleMesh-ai
+      - RuleMesh-Nodes
+      - DIRECT
+      - REPLACE-ME
+  - name: RuleMesh-copilot
+    type: select
+    proxies:
+      - RuleMesh-ai
+      - RuleMesh-Nodes
+      - DIRECT
+      - REPLACE-ME
+  - name: RuleMesh-perplexity
+    type: select
+    proxies:
+      - RuleMesh-ai
+      - RuleMesh-Nodes
+      - DIRECT
+      - REPLACE-ME
+  - name: RuleMesh-cursor
+    type: select
+    proxies:
+      - RuleMesh-ai
+      - RuleMesh-Nodes
+      - DIRECT
+      - REPLACE-ME
+  - name: RuleMesh-openrouter
+    type: select
+    proxies:
+      - RuleMesh-ai
+      - RuleMesh-Nodes
+      - DIRECT
+      - REPLACE-ME
   - name: RuleMesh-ai-other
     type: select
     proxies:
       - RuleMesh-ai
+      - RuleMesh-Nodes
+      - DIRECT
+      - REPLACE-ME
+  - name: RuleMesh-x
+    type: select
+    proxies:
+      - RuleMesh-social
+      - RuleMesh-Nodes
+      - DIRECT
+      - REPLACE-ME
+  - name: RuleMesh-meta
+    type: select
+    proxies:
+      - RuleMesh-social
       - RuleMesh-Nodes
       - DIRECT
       - REPLACE-ME
@@ -214,6 +263,34 @@ rule-providers:
     url: https://codingmesh.github.io/ruleset/Clash/non_ip/apple_intelligence.txt
     path: ./rulemesh/rulemesh-non_ip-apple_intelligence.txt
     interval: 86400
+  rulemesh-domainset-cursor:
+    type: http
+    behavior: domain
+    format: text
+    url: https://codingmesh.github.io/ruleset/Clash/domainset/cursor.txt
+    path: ./rulemesh/rulemesh-domainset-cursor.txt
+    interval: 86400
+  rulemesh-domainset-openrouter:
+    type: http
+    behavior: domain
+    format: text
+    url: https://codingmesh.github.io/ruleset/Clash/domainset/openrouter.txt
+    path: ./rulemesh/rulemesh-domainset-openrouter.txt
+    interval: 86400
+  rulemesh-domainset-twitter:
+    type: http
+    behavior: domain
+    format: text
+    url: https://codingmesh.github.io/ruleset/Clash/domainset/twitter.txt
+    path: ./rulemesh/rulemesh-domainset-twitter.txt
+    interval: 86400
+  rulemesh-domainset-meta:
+    type: http
+    behavior: domain
+    format: text
+    url: https://codingmesh.github.io/ruleset/Clash/domainset/meta.txt
+    path: ./rulemesh/rulemesh-domainset-meta.txt
+    interval: 86400
   rulemesh-domainset-ai-other:
     type: http
     behavior: domain
@@ -255,13 +332,6 @@ rule-providers:
     format: text
     url: https://codingmesh.github.io/ruleset/Clash/domainset/whatsapp.txt
     path: ./rulemesh/rulemesh-domainset-whatsapp.txt
-    interval: 86400
-  rulemesh-domainset-twitter:
-    type: http
-    behavior: domain
-    format: text
-    url: https://codingmesh.github.io/ruleset/Clash/domainset/twitter.txt
-    path: ./rulemesh/rulemesh-domainset-twitter.txt
     interval: 86400
   rulemesh-domainset-instagram:
     type: http
@@ -515,6 +585,55 @@ rule-providers:
     url: https://codingmesh.github.io/ruleset/Clash/domainset/nintendo.txt
     path: ./rulemesh/rulemesh-domainset-nintendo.txt
     interval: 86400
+  rulemesh-non_ip-stream:
+    type: http
+    behavior: classical
+    format: text
+    url: https://codingmesh.github.io/ruleset/Clash/non_ip/stream.txt
+    path: ./rulemesh/rulemesh-non_ip-stream.txt
+    interval: 86400
+  rulemesh-non_ip-stream_us:
+    type: http
+    behavior: classical
+    format: text
+    url: https://codingmesh.github.io/ruleset/Clash/non_ip/stream_us.txt
+    path: ./rulemesh/rulemesh-non_ip-stream_us.txt
+    interval: 86400
+  rulemesh-non_ip-stream_eu:
+    type: http
+    behavior: classical
+    format: text
+    url: https://codingmesh.github.io/ruleset/Clash/non_ip/stream_eu.txt
+    path: ./rulemesh/rulemesh-non_ip-stream_eu.txt
+    interval: 86400
+  rulemesh-non_ip-stream_hk:
+    type: http
+    behavior: classical
+    format: text
+    url: https://codingmesh.github.io/ruleset/Clash/non_ip/stream_hk.txt
+    path: ./rulemesh/rulemesh-non_ip-stream_hk.txt
+    interval: 86400
+  rulemesh-non_ip-stream_tw:
+    type: http
+    behavior: classical
+    format: text
+    url: https://codingmesh.github.io/ruleset/Clash/non_ip/stream_tw.txt
+    path: ./rulemesh/rulemesh-non_ip-stream_tw.txt
+    interval: 86400
+  rulemesh-non_ip-stream_jp:
+    type: http
+    behavior: classical
+    format: text
+    url: https://codingmesh.github.io/ruleset/Clash/non_ip/stream_jp.txt
+    path: ./rulemesh/rulemesh-non_ip-stream_jp.txt
+    interval: 86400
+  rulemesh-non_ip-stream_kr:
+    type: http
+    behavior: classical
+    format: text
+    url: https://codingmesh.github.io/ruleset/Clash/non_ip/stream_kr.txt
+    path: ./rulemesh/rulemesh-non_ip-stream_kr.txt
+    interval: 86400
   rulemesh-domainset-downloads:
     type: http
     behavior: domain
@@ -690,55 +809,6 @@ rule-providers:
     url: https://codingmesh.github.io/ruleset/Clash/domainset/icloud_private_relay.txt
     path: ./rulemesh/rulemesh-domainset-icloud_private_relay.txt
     interval: 86400
-  rulemesh-non_ip-stream:
-    type: http
-    behavior: classical
-    format: text
-    url: https://codingmesh.github.io/ruleset/Clash/non_ip/stream.txt
-    path: ./rulemesh/rulemesh-non_ip-stream.txt
-    interval: 86400
-  rulemesh-non_ip-stream_eu:
-    type: http
-    behavior: classical
-    format: text
-    url: https://codingmesh.github.io/ruleset/Clash/non_ip/stream_eu.txt
-    path: ./rulemesh/rulemesh-non_ip-stream_eu.txt
-    interval: 86400
-  rulemesh-non_ip-stream_hk:
-    type: http
-    behavior: classical
-    format: text
-    url: https://codingmesh.github.io/ruleset/Clash/non_ip/stream_hk.txt
-    path: ./rulemesh/rulemesh-non_ip-stream_hk.txt
-    interval: 86400
-  rulemesh-non_ip-stream_jp:
-    type: http
-    behavior: classical
-    format: text
-    url: https://codingmesh.github.io/ruleset/Clash/non_ip/stream_jp.txt
-    path: ./rulemesh/rulemesh-non_ip-stream_jp.txt
-    interval: 86400
-  rulemesh-non_ip-stream_kr:
-    type: http
-    behavior: classical
-    format: text
-    url: https://codingmesh.github.io/ruleset/Clash/non_ip/stream_kr.txt
-    path: ./rulemesh/rulemesh-non_ip-stream_kr.txt
-    interval: 86400
-  rulemesh-non_ip-stream_tw:
-    type: http
-    behavior: classical
-    format: text
-    url: https://codingmesh.github.io/ruleset/Clash/non_ip/stream_tw.txt
-    path: ./rulemesh/rulemesh-non_ip-stream_tw.txt
-    interval: 86400
-  rulemesh-non_ip-stream_us:
-    type: http
-    behavior: classical
-    format: text
-    url: https://codingmesh.github.io/ruleset/Clash/non_ip/stream_us.txt
-    path: ./rulemesh/rulemesh-non_ip-stream_us.txt
-    interval: 86400
   rulemesh-domainset-cdn-global:
     type: http
     behavior: domain
@@ -795,6 +865,55 @@ rule-providers:
     url: https://codingmesh.github.io/ruleset/Clash/ip/telegram.no-resolve.txt
     path: ./rulemesh/rulemesh-ip-telegram-no-resolve.txt
     interval: 86400
+  rulemesh-ip-stream:
+    type: http
+    behavior: classical
+    format: text
+    url: https://codingmesh.github.io/ruleset/Clash/ip/stream.txt
+    path: ./rulemesh/rulemesh-ip-stream.txt
+    interval: 86400
+  rulemesh-ip-stream_us:
+    type: http
+    behavior: classical
+    format: text
+    url: https://codingmesh.github.io/ruleset/Clash/ip/stream_us.txt
+    path: ./rulemesh/rulemesh-ip-stream_us.txt
+    interval: 86400
+  rulemesh-ip-stream_eu:
+    type: http
+    behavior: classical
+    format: text
+    url: https://codingmesh.github.io/ruleset/Clash/ip/stream_eu.txt
+    path: ./rulemesh/rulemesh-ip-stream_eu.txt
+    interval: 86400
+  rulemesh-ip-stream_hk:
+    type: http
+    behavior: classical
+    format: text
+    url: https://codingmesh.github.io/ruleset/Clash/ip/stream_hk.txt
+    path: ./rulemesh/rulemesh-ip-stream_hk.txt
+    interval: 86400
+  rulemesh-ip-stream_tw:
+    type: http
+    behavior: classical
+    format: text
+    url: https://codingmesh.github.io/ruleset/Clash/ip/stream_tw.txt
+    path: ./rulemesh/rulemesh-ip-stream_tw.txt
+    interval: 86400
+  rulemesh-ip-stream_jp:
+    type: http
+    behavior: classical
+    format: text
+    url: https://codingmesh.github.io/ruleset/Clash/ip/stream_jp.txt
+    path: ./rulemesh/rulemesh-ip-stream_jp.txt
+    interval: 86400
+  rulemesh-ip-stream_kr:
+    type: http
+    behavior: classical
+    format: text
+    url: https://codingmesh.github.io/ruleset/Clash/ip/stream_kr.txt
+    path: ./rulemesh/rulemesh-ip-stream_kr.txt
+    interval: 86400
   rulemesh-ip-download:
     type: http
     behavior: classical
@@ -837,55 +956,6 @@ rule-providers:
     url: https://codingmesh.github.io/ruleset/Clash/ip/apple_services.txt
     path: ./rulemesh/rulemesh-ip-apple_services.txt
     interval: 86400
-  rulemesh-ip-stream:
-    type: http
-    behavior: classical
-    format: text
-    url: https://codingmesh.github.io/ruleset/Clash/ip/stream.txt
-    path: ./rulemesh/rulemesh-ip-stream.txt
-    interval: 86400
-  rulemesh-ip-stream_eu:
-    type: http
-    behavior: classical
-    format: text
-    url: https://codingmesh.github.io/ruleset/Clash/ip/stream_eu.txt
-    path: ./rulemesh/rulemesh-ip-stream_eu.txt
-    interval: 86400
-  rulemesh-ip-stream_hk:
-    type: http
-    behavior: classical
-    format: text
-    url: https://codingmesh.github.io/ruleset/Clash/ip/stream_hk.txt
-    path: ./rulemesh/rulemesh-ip-stream_hk.txt
-    interval: 86400
-  rulemesh-ip-stream_jp:
-    type: http
-    behavior: classical
-    format: text
-    url: https://codingmesh.github.io/ruleset/Clash/ip/stream_jp.txt
-    path: ./rulemesh/rulemesh-ip-stream_jp.txt
-    interval: 86400
-  rulemesh-ip-stream_kr:
-    type: http
-    behavior: classical
-    format: text
-    url: https://codingmesh.github.io/ruleset/Clash/ip/stream_kr.txt
-    path: ./rulemesh/rulemesh-ip-stream_kr.txt
-    interval: 86400
-  rulemesh-ip-stream_tw:
-    type: http
-    behavior: classical
-    format: text
-    url: https://codingmesh.github.io/ruleset/Clash/ip/stream_tw.txt
-    path: ./rulemesh/rulemesh-ip-stream_tw.txt
-    interval: 86400
-  rulemesh-ip-stream_us:
-    type: http
-    behavior: classical
-    format: text
-    url: https://codingmesh.github.io/ruleset/Clash/ip/stream_us.txt
-    path: ./rulemesh/rulemesh-ip-stream_us.txt
-    interval: 86400
   rulemesh-ip-telegram_asn:
     type: http
     behavior: classical
@@ -907,20 +977,23 @@ rules:
   - RULE-SET,rulemesh-domainset-anthropic,RuleMesh-anthropic
   - RULE-SET,rulemesh-domainset-openai,RuleMesh-openai
   - RULE-SET,rulemesh-domainset-gemini,RuleMesh-gemini
-  - RULE-SET,rulemesh-domainset-copilot,RuleMesh-ai-other
-  - RULE-SET,rulemesh-domainset-xai,RuleMesh-ai-other
-  - RULE-SET,rulemesh-domainset-perplexity,RuleMesh-ai-other
+  - RULE-SET,rulemesh-domainset-copilot,RuleMesh-copilot
+  - RULE-SET,rulemesh-domainset-xai,RuleMesh-grok
+  - RULE-SET,rulemesh-domainset-perplexity,RuleMesh-perplexity
   - RULE-SET,rulemesh-domainset-apple-intelligence,RuleMesh-ai-other
   - RULE-SET,rulemesh-non_ip-apple_intelligence,RuleMesh-ai-other
+  - RULE-SET,rulemesh-domainset-cursor,RuleMesh-cursor
+  - RULE-SET,rulemesh-domainset-openrouter,RuleMesh-openrouter
+  - RULE-SET,rulemesh-domainset-twitter,RuleMesh-x
+  - RULE-SET,rulemesh-domainset-meta,RuleMesh-meta
   - RULE-SET,rulemesh-domainset-ai-other,RuleMesh-ai-other
   - RULE-SET,rulemesh-non_ip-ai,RuleMesh-ai-other
   - RULE-SET,rulemesh-domainset-telegram,RuleMesh-telegram
   - RULE-SET,rulemesh-non_ip-telegram,RuleMesh-telegram
   - RULE-SET,rulemesh-domainset-discord,RuleMesh-social
-  - RULE-SET,rulemesh-domainset-whatsapp,RuleMesh-social
-  - RULE-SET,rulemesh-domainset-twitter,RuleMesh-social
-  - RULE-SET,rulemesh-domainset-instagram,RuleMesh-social
-  - RULE-SET,rulemesh-domainset-facebook,RuleMesh-social
+  - RULE-SET,rulemesh-domainset-whatsapp,RuleMesh-meta
+  - RULE-SET,rulemesh-domainset-instagram,RuleMesh-meta
+  - RULE-SET,rulemesh-domainset-facebook,RuleMesh-meta
   - RULE-SET,rulemesh-domainset-reddit,RuleMesh-social
   - RULE-SET,rulemesh-domainset-youtube,RuleMesh-youtube
   - RULE-SET,rulemesh-domainset-netflix,RuleMesh-netflix
@@ -955,6 +1028,13 @@ rules:
   - RULE-SET,rulemesh-domainset-playstation,RuleMesh-games
   - RULE-SET,rulemesh-domainset-xbox,RuleMesh-games
   - RULE-SET,rulemesh-domainset-nintendo,RuleMesh-games
+  - RULE-SET,rulemesh-non_ip-stream,RuleMesh-streaming
+  - RULE-SET,rulemesh-non_ip-stream_us,RuleMesh-streaming
+  - RULE-SET,rulemesh-non_ip-stream_eu,RuleMesh-streaming
+  - RULE-SET,rulemesh-non_ip-stream_hk,RuleMesh-streaming
+  - RULE-SET,rulemesh-non_ip-stream_tw,RuleMesh-streaming
+  - RULE-SET,rulemesh-non_ip-stream_jp,RuleMesh-streaming
+  - RULE-SET,rulemesh-non_ip-stream_kr,RuleMesh-streaming
   - RULE-SET,rulemesh-domainset-downloads,RuleMesh-downloads
   - RULE-SET,rulemesh-domainset-apple,RuleMesh-apple
   - RULE-SET,rulemesh-domainset-google,RuleMesh-google
@@ -980,13 +1060,6 @@ rules:
   - RULE-SET,rulemesh-domainset-apple_cdn,RuleMesh-apple
   - RULE-SET,rulemesh-non_ip-apple_services,RuleMesh-apple
   - RULE-SET,rulemesh-domainset-icloud_private_relay,RuleMesh-apple
-  - RULE-SET,rulemesh-non_ip-stream,RuleMesh-streaming
-  - RULE-SET,rulemesh-non_ip-stream_eu,RuleMesh-streaming
-  - RULE-SET,rulemesh-non_ip-stream_hk,RuleMesh-streaming
-  - RULE-SET,rulemesh-non_ip-stream_jp,RuleMesh-streaming
-  - RULE-SET,rulemesh-non_ip-stream_kr,RuleMesh-streaming
-  - RULE-SET,rulemesh-non_ip-stream_tw,RuleMesh-streaming
-  - RULE-SET,rulemesh-non_ip-stream_us,RuleMesh-streaming
   - RULE-SET,rulemesh-domainset-cdn-global,RuleMesh-downloads
   - RULE-SET,rulemesh-domainset-global,RuleMesh-fallback
   - RULE-SET,rulemesh-non_ip-global,RuleMesh-fallback
@@ -995,19 +1068,19 @@ rules:
   - RULE-SET,rulemesh-ip-openai-no-resolve,RuleMesh-openai
   - RULE-SET,rulemesh-ip-ai,RuleMesh-ai-other
   - RULE-SET,rulemesh-ip-telegram-no-resolve,RuleMesh-telegram
+  - RULE-SET,rulemesh-ip-stream,RuleMesh-streaming
+  - RULE-SET,rulemesh-ip-stream_us,RuleMesh-streaming
+  - RULE-SET,rulemesh-ip-stream_eu,RuleMesh-streaming
+  - RULE-SET,rulemesh-ip-stream_hk,RuleMesh-streaming
+  - RULE-SET,rulemesh-ip-stream_tw,RuleMesh-streaming
+  - RULE-SET,rulemesh-ip-stream_jp,RuleMesh-streaming
+  - RULE-SET,rulemesh-ip-stream_kr,RuleMesh-streaming
   - RULE-SET,rulemesh-ip-download,RuleMesh-downloads
   - RULE-SET,rulemesh-ip-cdn,RuleMesh-downloads
   - RULE-SET,rulemesh-ip-china,RuleMesh-china
   - RULE-SET,rulemesh-ip-domestic,RuleMesh-china
   - RULE-SET,rulemesh-ip-neteasemusic,RuleMesh-china
   - RULE-SET,rulemesh-ip-apple_services,RuleMesh-apple
-  - RULE-SET,rulemesh-ip-stream,RuleMesh-streaming
-  - RULE-SET,rulemesh-ip-stream_eu,RuleMesh-streaming
-  - RULE-SET,rulemesh-ip-stream_hk,RuleMesh-streaming
-  - RULE-SET,rulemesh-ip-stream_jp,RuleMesh-streaming
-  - RULE-SET,rulemesh-ip-stream_kr,RuleMesh-streaming
-  - RULE-SET,rulemesh-ip-stream_tw,RuleMesh-streaming
-  - RULE-SET,rulemesh-ip-stream_us,RuleMesh-streaming
   - RULE-SET,rulemesh-ip-telegram_asn,RuleMesh-telegram
   - RULE-SET,rulemesh-ip-teleproto,RuleMesh-telegram
   - GEOIP,CN,RuleMesh-china

@@ -1,7 +1,7 @@
 #########################################
 # RuleMesh Ruleset - anthropic
-# Last Updated: 2026-11-10T08:03:09.160Z
-# Size: 23
+# Last Updated: 2026-12-02T17:27:51.726Z
+# Size: 24
 # License: AGPL 3.0
 # Homepage: https://codingmesh.github.io/ruleset/
 # GitHub: https://github.com/codingmesh/rulemesh
@@ -10,7 +10,7 @@
 # Synced from MetaCubeX/meta-rules-dat@83c8208bdfae92b1caaa29745f51f233b6f1847e.
 # Provenance and license details: https://github.com/codingmesh/rulemesh/blob/main/THIRD_PARTY_NOTICES.md
 #
-# $content-hash-v1$:GSE-4jRRxXDXkYsrDey2Ih7KnNpo89gAoQfvN7nAV4s$
+# $content-hash-v1$:LJfr_e8JiCghM0zq0ZU_lSKDYQoo1Mo7oYV5pTva5qg$
 #########################################
 ruleset.marker.rulemesh.invalid
 +.ant.dev
@@ -31,6 +31,7 @@ ruleset.marker.rulemesh.invalid
 +.claudemcpclient.com
 +.claudemcpcontent.com
 +.claudeusercontent.com
+anthropic.statuspage.io
 o1158394.ingest.us.sentry.io
 browser-intake-us5-datadoghq.com
 servd-anthropic-website.b-cdn.net

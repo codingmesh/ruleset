@@ -4,6 +4,7 @@
     {
       "domain": [
         "ruleset.marker.rulemesh.invalid",
+        "anthropic.statuspage.io",
         "o1158394.ingest.us.sentry.io",
         "browser-intake-us5-datadoghq.com",
         "servd-anthropic-website.b-cdn.net",

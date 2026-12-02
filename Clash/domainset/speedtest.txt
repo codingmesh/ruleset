@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-11-29T14:18:08.082Z
-# Size: 3519
+# Last Updated: 2026-12-02T17:27:52.296Z
+# Size: 3522
 # License: AGPL 3.0
 # Homepage: https://codingmesh.github.io/ruleset/
 # GitHub: https://github.com/codingmesh/rulemesh
@@ -9,7 +9,7 @@
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:W3B8CKPGimQZCSiYes-BBET_FBRFFQjITFYL_-IuhWI$
+# $content-hash-v1$:kmR0GH4d1B9S6s19sXKmAGb0RWOua-vCVjXwUkMLcuE$
 #########################################
 ruleset.marker.rulemesh.invalid
 +.fast.com
@@ -2313,6 +2313,7 @@ yjl-speed.twmbroadband.com
 ab-jlh-ookla01.air-band.net
 ab-thn-ookla01.air-band.net
 alln-ks-st.highlinefast.com
+ams.speedtest.flavius.cloud
 awaelisp.premiumtechiot.com
 ber.wsqm.telekom-dienste.de
 ca00svp-speed11.svc.tds.net
@@ -2604,6 +2605,7 @@ speedtest.isppapagaio.com.br
 speedtest.la2.gigabitnow.com
 speedtest.lax.hivelocity.net
 speedtest.ld7.fdcservers.net
+speedtest.lilypawdigital.net
 speedtest.mad.fdcservers.net
 speedtest.mia.fdcservers.net
 speedtest.newberlinfiber.net
@@ -3183,6 +3185,7 @@ ookla.jgainterlinktelecom.com.br
 ooklaspeedtest.wilcowireless.com
 pri-r450-speedtest.metrocomm.com
 puteaux3.d2m.c2d.liveservices.fr
+qoeookla-albq-01.sys.comcast.net
 qoeookla-mimi-01.sys.comcast.net
 qoeookla-ncst-01.sys.comcast.net
 qoeookla-rmnd-01.sys.comcast.net

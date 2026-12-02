@@ -67,9 +67,79 @@
     },
     {
       "type": "selector",
+      "tag": "RuleMesh-grok",
+      "outbounds": [
+        "RuleMesh-ai",
+        "RuleMesh-Nodes",
+        "RuleMesh-Direct",
+        "REPLACE-ME"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "RuleMesh-copilot",
+      "outbounds": [
+        "RuleMesh-ai",
+        "RuleMesh-Nodes",
+        "RuleMesh-Direct",
+        "REPLACE-ME"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "RuleMesh-perplexity",
+      "outbounds": [
+        "RuleMesh-ai",
+        "RuleMesh-Nodes",
+        "RuleMesh-Direct",
+        "REPLACE-ME"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "RuleMesh-cursor",
+      "outbounds": [
+        "RuleMesh-ai",
+        "RuleMesh-Nodes",
+        "RuleMesh-Direct",
+        "REPLACE-ME"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "RuleMesh-openrouter",
+      "outbounds": [
+        "RuleMesh-ai",
+        "RuleMesh-Nodes",
+        "RuleMesh-Direct",
+        "REPLACE-ME"
+      ]
+    },
+    {
+      "type": "selector",
       "tag": "RuleMesh-ai-other",
       "outbounds": [
         "RuleMesh-ai",
+        "RuleMesh-Nodes",
+        "RuleMesh-Direct",
+        "REPLACE-ME"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "RuleMesh-x",
+      "outbounds": [
+        "RuleMesh-social",
+        "RuleMesh-Nodes",
+        "RuleMesh-Direct",
+        "REPLACE-ME"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "RuleMesh-meta",
+      "outbounds": [
+        "RuleMesh-social",
         "RuleMesh-Nodes",
         "RuleMesh-Direct",
         "REPLACE-ME"
@@ -370,6 +440,38 @@
       },
       {
         "type": "remote",
+        "tag": "rulemesh-domainset-cursor",
+        "format": "source",
+        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/cursor.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
+        "tag": "rulemesh-domainset-openrouter",
+        "format": "source",
+        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/openrouter.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
+        "tag": "rulemesh-domainset-twitter",
+        "format": "source",
+        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/twitter.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
+        "tag": "rulemesh-domainset-meta",
+        "format": "source",
+        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/meta.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
         "tag": "rulemesh-domainset-ai-other",
         "format": "source",
         "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/ai-other.json",
@@ -413,14 +515,6 @@
         "tag": "rulemesh-domainset-whatsapp",
         "format": "source",
         "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/whatsapp.json",
-        "update_interval": "1d",
-        "download_detour": "RuleMesh-Nodes"
-      },
-      {
-        "type": "remote",
-        "tag": "rulemesh-domainset-twitter",
-        "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/twitter.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -714,6 +808,62 @@
       },
       {
         "type": "remote",
+        "tag": "rulemesh-non_ip-stream",
+        "format": "source",
+        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/stream.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
+        "tag": "rulemesh-non_ip-stream_us",
+        "format": "source",
+        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/stream_us.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
+        "tag": "rulemesh-non_ip-stream_eu",
+        "format": "source",
+        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/stream_eu.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
+        "tag": "rulemesh-non_ip-stream_hk",
+        "format": "source",
+        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/stream_hk.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
+        "tag": "rulemesh-non_ip-stream_tw",
+        "format": "source",
+        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/stream_tw.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
+        "tag": "rulemesh-non_ip-stream_jp",
+        "format": "source",
+        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/stream_jp.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
+        "tag": "rulemesh-non_ip-stream_kr",
+        "format": "source",
+        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/stream_kr.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
         "tag": "rulemesh-domainset-downloads",
         "format": "source",
         "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/downloads.json",
@@ -914,62 +1064,6 @@
       },
       {
         "type": "remote",
-        "tag": "rulemesh-non_ip-stream",
-        "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/stream.json",
-        "update_interval": "1d",
-        "download_detour": "RuleMesh-Nodes"
-      },
-      {
-        "type": "remote",
-        "tag": "rulemesh-non_ip-stream_eu",
-        "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/stream_eu.json",
-        "update_interval": "1d",
-        "download_detour": "RuleMesh-Nodes"
-      },
-      {
-        "type": "remote",
-        "tag": "rulemesh-non_ip-stream_hk",
-        "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/stream_hk.json",
-        "update_interval": "1d",
-        "download_detour": "RuleMesh-Nodes"
-      },
-      {
-        "type": "remote",
-        "tag": "rulemesh-non_ip-stream_jp",
-        "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/stream_jp.json",
-        "update_interval": "1d",
-        "download_detour": "RuleMesh-Nodes"
-      },
-      {
-        "type": "remote",
-        "tag": "rulemesh-non_ip-stream_kr",
-        "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/stream_kr.json",
-        "update_interval": "1d",
-        "download_detour": "RuleMesh-Nodes"
-      },
-      {
-        "type": "remote",
-        "tag": "rulemesh-non_ip-stream_tw",
-        "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/stream_tw.json",
-        "update_interval": "1d",
-        "download_detour": "RuleMesh-Nodes"
-      },
-      {
-        "type": "remote",
-        "tag": "rulemesh-non_ip-stream_us",
-        "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/non_ip/stream_us.json",
-        "update_interval": "1d",
-        "download_detour": "RuleMesh-Nodes"
-      },
-      {
-        "type": "remote",
         "tag": "rulemesh-domainset-cdn-global",
         "format": "source",
         "url": "https://codingmesh.github.io/ruleset/sing-box/domainset/cdn-global.json",
@@ -1042,6 +1136,62 @@
       },
       {
         "type": "remote",
+        "tag": "rulemesh-ip-stream",
+        "format": "source",
+        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/stream.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
+        "tag": "rulemesh-ip-stream_us",
+        "format": "source",
+        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/stream_us.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
+        "tag": "rulemesh-ip-stream_eu",
+        "format": "source",
+        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/stream_eu.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
+        "tag": "rulemesh-ip-stream_hk",
+        "format": "source",
+        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/stream_hk.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
+        "tag": "rulemesh-ip-stream_tw",
+        "format": "source",
+        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/stream_tw.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
+        "tag": "rulemesh-ip-stream_jp",
+        "format": "source",
+        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/stream_jp.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
+        "tag": "rulemesh-ip-stream_kr",
+        "format": "source",
+        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/stream_kr.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
         "tag": "rulemesh-ip-download",
         "format": "source",
         "url": "https://codingmesh.github.io/ruleset/sing-box/ip/download.json",
@@ -1085,62 +1235,6 @@
         "tag": "rulemesh-ip-apple_services",
         "format": "source",
         "url": "https://codingmesh.github.io/ruleset/sing-box/ip/apple_services.json",
-        "update_interval": "1d",
-        "download_detour": "RuleMesh-Nodes"
-      },
-      {
-        "type": "remote",
-        "tag": "rulemesh-ip-stream",
-        "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/stream.json",
-        "update_interval": "1d",
-        "download_detour": "RuleMesh-Nodes"
-      },
-      {
-        "type": "remote",
-        "tag": "rulemesh-ip-stream_eu",
-        "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/stream_eu.json",
-        "update_interval": "1d",
-        "download_detour": "RuleMesh-Nodes"
-      },
-      {
-        "type": "remote",
-        "tag": "rulemesh-ip-stream_hk",
-        "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/stream_hk.json",
-        "update_interval": "1d",
-        "download_detour": "RuleMesh-Nodes"
-      },
-      {
-        "type": "remote",
-        "tag": "rulemesh-ip-stream_jp",
-        "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/stream_jp.json",
-        "update_interval": "1d",
-        "download_detour": "RuleMesh-Nodes"
-      },
-      {
-        "type": "remote",
-        "tag": "rulemesh-ip-stream_kr",
-        "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/stream_kr.json",
-        "update_interval": "1d",
-        "download_detour": "RuleMesh-Nodes"
-      },
-      {
-        "type": "remote",
-        "tag": "rulemesh-ip-stream_tw",
-        "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/stream_tw.json",
-        "update_interval": "1d",
-        "download_detour": "RuleMesh-Nodes"
-      },
-      {
-        "type": "remote",
-        "tag": "rulemesh-ip-stream_us",
-        "format": "source",
-        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/stream_us.json",
         "update_interval": "1d",
         "download_detour": "RuleMesh-Nodes"
       },
@@ -1257,21 +1351,21 @@
           "rulemesh-domainset-copilot"
         ],
         "action": "route",
-        "outbound": "RuleMesh-ai-other"
+        "outbound": "RuleMesh-copilot"
       },
       {
         "rule_set": [
           "rulemesh-domainset-xai"
         ],
         "action": "route",
-        "outbound": "RuleMesh-ai-other"
+        "outbound": "RuleMesh-grok"
       },
       {
         "rule_set": [
           "rulemesh-domainset-perplexity"
         ],
         "action": "route",
-        "outbound": "RuleMesh-ai-other"
+        "outbound": "RuleMesh-perplexity"
       },
       {
         "rule_set": [
@@ -1286,6 +1380,34 @@
         ],
         "action": "route",
         "outbound": "RuleMesh-ai-other"
+      },
+      {
+        "rule_set": [
+          "rulemesh-domainset-cursor"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-cursor"
+      },
+      {
+        "rule_set": [
+          "rulemesh-domainset-openrouter"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-openrouter"
+      },
+      {
+        "rule_set": [
+          "rulemesh-domainset-twitter"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-x"
+      },
+      {
+        "rule_set": [
+          "rulemesh-domainset-meta"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-meta"
       },
       {
         "rule_set": [
@@ -1327,28 +1449,21 @@
           "rulemesh-domainset-whatsapp"
         ],
         "action": "route",
-        "outbound": "RuleMesh-social"
-      },
-      {
-        "rule_set": [
-          "rulemesh-domainset-twitter"
-        ],
-        "action": "route",
-        "outbound": "RuleMesh-social"
+        "outbound": "RuleMesh-meta"
       },
       {
         "rule_set": [
           "rulemesh-domainset-instagram"
         ],
         "action": "route",
-        "outbound": "RuleMesh-social"
+        "outbound": "RuleMesh-meta"
       },
       {
         "rule_set": [
           "rulemesh-domainset-facebook"
         ],
         "action": "route",
-        "outbound": "RuleMesh-social"
+        "outbound": "RuleMesh-meta"
       },
       {
         "rule_set": [
@@ -1590,6 +1705,55 @@
       },
       {
         "rule_set": [
+          "rulemesh-non_ip-stream"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-streaming"
+      },
+      {
+        "rule_set": [
+          "rulemesh-non_ip-stream_us"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-streaming"
+      },
+      {
+        "rule_set": [
+          "rulemesh-non_ip-stream_eu"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-streaming"
+      },
+      {
+        "rule_set": [
+          "rulemesh-non_ip-stream_hk"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-streaming"
+      },
+      {
+        "rule_set": [
+          "rulemesh-non_ip-stream_tw"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-streaming"
+      },
+      {
+        "rule_set": [
+          "rulemesh-non_ip-stream_jp"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-streaming"
+      },
+      {
+        "rule_set": [
+          "rulemesh-non_ip-stream_kr"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-streaming"
+      },
+      {
+        "rule_set": [
           "rulemesh-domainset-downloads"
         ],
         "action": "route",
@@ -1765,55 +1929,6 @@
       },
       {
         "rule_set": [
-          "rulemesh-non_ip-stream"
-        ],
-        "action": "route",
-        "outbound": "RuleMesh-streaming"
-      },
-      {
-        "rule_set": [
-          "rulemesh-non_ip-stream_eu"
-        ],
-        "action": "route",
-        "outbound": "RuleMesh-streaming"
-      },
-      {
-        "rule_set": [
-          "rulemesh-non_ip-stream_hk"
-        ],
-        "action": "route",
-        "outbound": "RuleMesh-streaming"
-      },
-      {
-        "rule_set": [
-          "rulemesh-non_ip-stream_jp"
-        ],
-        "action": "route",
-        "outbound": "RuleMesh-streaming"
-      },
-      {
-        "rule_set": [
-          "rulemesh-non_ip-stream_kr"
-        ],
-        "action": "route",
-        "outbound": "RuleMesh-streaming"
-      },
-      {
-        "rule_set": [
-          "rulemesh-non_ip-stream_tw"
-        ],
-        "action": "route",
-        "outbound": "RuleMesh-streaming"
-      },
-      {
-        "rule_set": [
-          "rulemesh-non_ip-stream_us"
-        ],
-        "action": "route",
-        "outbound": "RuleMesh-streaming"
-      },
-      {
-        "rule_set": [
           "rulemesh-domainset-cdn-global"
         ],
         "action": "route",
@@ -1862,6 +1977,13 @@
       },
       {
         "rule_set": [
+          "rulemesh-ip-stream"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-streaming"
+      },
+      {
+        "rule_set": [
           "rulemesh-ip-download"
         ],
         "action": "route",
@@ -1890,13 +2012,6 @@
       },
       {
         "rule_set": [
-          "rulemesh-ip-stream"
-        ],
-        "action": "route",
-        "outbound": "RuleMesh-streaming"
-      },
-      {
-        "rule_set": [
           "rulemesh-ip-teleproto"
         ],
         "action": "route",
@@ -1921,17 +2036,10 @@
       },
       {
         "rule_set": [
-          "rulemesh-ip-cdn"
+          "rulemesh-ip-stream_us"
         ],
         "action": "route",
-        "outbound": "RuleMesh-downloads"
-      },
-      {
-        "rule_set": [
-          "rulemesh-ip-china"
-        ],
-        "action": "route",
-        "outbound": "RuleMesh-china"
+        "outbound": "RuleMesh-streaming"
       },
       {
         "rule_set": [
@@ -1943,6 +2051,13 @@
       {
         "rule_set": [
           "rulemesh-ip-stream_hk"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-streaming"
+      },
+      {
+        "rule_set": [
+          "rulemesh-ip-stream_tw"
         ],
         "action": "route",
         "outbound": "RuleMesh-streaming"
@@ -1963,17 +2078,17 @@
       },
       {
         "rule_set": [
-          "rulemesh-ip-stream_tw"
+          "rulemesh-ip-cdn"
         ],
         "action": "route",
-        "outbound": "RuleMesh-streaming"
+        "outbound": "RuleMesh-downloads"
       },
       {
         "rule_set": [
-          "rulemesh-ip-stream_us"
+          "rulemesh-ip-china"
         ],
         "action": "route",
-        "outbound": "RuleMesh-streaming"
+        "outbound": "RuleMesh-china"
       },
       {
         "rule_set": [

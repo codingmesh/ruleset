@@ -14,12 +14,16 @@
         "geminiweb-pa.clients.google.com",
         "geminiweb-pa.clients6.google.com",
         "alkalicore-pa.clients6.google.com",
+        "appsgenaiserver-pa.googleapis.com",
         "daily-cloudcode-pa.googleapis.com",
+        "appsgenaiserver-pa.clients.google.com",
+        "appsgenaiserver-pa.clients6.google.com",
         "alkalimakersuite-pa.clients6.google.com",
         "webchannel-alkalimakersuite-pa.clients6.google.com"
       ],
       "domain_suffix": [
         "ruleset.marker.rulemesh.invalid",
+        "gemma.ai",
         "ai.studio",
         "flow.google",
         "labs.google",
