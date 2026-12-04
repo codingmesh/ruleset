@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "category": "openai-api.no-resolve",
+  "partition": "ip",
+  "resolutionMode": "existing-only",
+  "targets": {
+    "mihomo": [],
+    "singbox": []
+  },
+  "projections": {
+    "mihomo": [],
+    "singbox": []
+  }
+}

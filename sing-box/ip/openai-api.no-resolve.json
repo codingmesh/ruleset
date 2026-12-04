@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": ["ruleset.marker.rulemesh.invalid"],
+      "domain_suffix": ["ruleset.marker.rulemesh.invalid"],
+      "ip_cidr": ["162.159.140.245/32", "172.66.0.243/32", "2606:4700:7::f3/128", "2a06:98c1:58::f3/128"]
+    }
+  ]
+}

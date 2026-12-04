@@ -913,6 +913,13 @@ rule-providers:
     url: https://codingmesh.github.io/ruleset/Clash/ip/private.resolve.txt
     path: ./rulemesh/rulemesh-ip-private-resolve.txt
     interval: 86400
+  rulemesh-ip-openai-api-no-resolve:
+    type: http
+    behavior: classical
+    format: text
+    url: https://codingmesh.github.io/ruleset/Clash/ip/openai-api.no-resolve.txt
+    path: ./rulemesh/rulemesh-ip-openai-api-no-resolve.txt
+    interval: 86400
   rulemesh-ip-openai-no-resolve:
     type: http
     behavior: classical
@@ -1143,6 +1150,7 @@ rules:
   - RULE-SET,rulemesh-ip-reject,RuleMesh-advertising
   - RULE-SET,rulemesh-ip-lan,RuleMesh-private
   - RULE-SET,rulemesh-ip-private-resolve,RuleMesh-private
+  - RULE-SET,rulemesh-ip-openai-api-no-resolve,RuleMesh-openai
   - RULE-SET,rulemesh-ip-openai-no-resolve,RuleMesh-openai
   - RULE-SET,rulemesh-ip-ai,RuleMesh-ai-other
   - RULE-SET,rulemesh-ip-telegram-no-resolve,RuleMesh-telegram

@@ -1040,6 +1040,14 @@
       },
       {
         "type": "remote",
+        "tag": "rulemesh-ip-openai-api-no-resolve",
+        "format": "source",
+        "url": "https://codingmesh.github.io/ruleset/sing-box/ip/openai-api.no-resolve.json",
+        "update_interval": "1d",
+        "download_detour": "RuleMesh-Nodes"
+      },
+      {
+        "type": "remote",
         "tag": "rulemesh-ip-openai-no-resolve",
         "format": "source",
         "url": "https://codingmesh.github.io/ruleset/sing-box/ip/openai.no-resolve.json",
@@ -1827,6 +1835,13 @@
         ],
         "action": "route",
         "outbound": "RuleMesh-fallback"
+      },
+      {
+        "rule_set": [
+          "rulemesh-ip-openai-api-no-resolve"
+        ],
+        "action": "route",
+        "outbound": "RuleMesh-openai"
       },
       {
         "rule_set": [
