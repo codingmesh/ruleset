@@ -4,7 +4,7 @@
     {
       "source": "Telegram MTProto help.getConfig (normalized public configuration)",
       "role": "dynamic",
-      "sha256": "20205124fce34d0b19b0a5b2394702b08903d61d7e8ecaaecbcabec9497c1aca"
+      "sha256": "80ceaf9def7868126a5b5f69c234c16dc54c0f370f76a146d34c70b0d0f2ddad"
     },
     {
       "source": "Telegram signed backup endpoints (production and test)",
@@ -20,19 +20,19 @@
       "source": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/exceptions.txt",
       "role": "dynamic",
       "sha256": "f6953e2333f0f6def760c87f3d594f2ca82d40c9487673876e337433b0f3ac9f",
-      "lastModified": "Wed, 09 Dec 2026 18:13:24 GMT"
+      "lastModified": "Thu, 10 Dec 2026 20:11:20 GMT"
     },
     {
       "source": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/exclusions.txt",
       "role": "dynamic",
       "sha256": "a23326cf633dc37ac3e33fbb318c2d55178015114ed1419b4bd2ee2942067bfa",
-      "lastModified": "Wed, 09 Dec 2026 18:13:24 GMT"
+      "lastModified": "Thu, 10 Dec 2026 20:11:18 GMT"
     },
     {
       "source": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
       "role": "dynamic",
-      "sha256": "f7f80e0b5b1a8b92beb846abeab0f4f2e0212242b6ed5c42d07ba4e7600f045c",
-      "lastModified": "Wed, 09 Dec 2026 18:13:24 GMT"
+      "sha256": "2420fad1ec72be0045100ad0df59187a9c925ead0ddac78b6a0de5a902a551fc",
+      "lastModified": "Thu, 10 Dec 2026 20:11:18 GMT"
     },
     {
       "source": "https://cdn.jsdelivr.net/gh/AdguardTeam/cname-trackers@master/data/combined_disguised_ads_justdomains.txt",
@@ -232,7 +232,7 @@
     {
       "source": "https://cdn.jsdelivr.net/npm/@adguard/scriptlets@latest/dist/redirect-files/googlesyndication-adsbygoogle.js",
       "role": "dynamic",
-      "sha256": "2b009a2e432009a224ee8065036c40ee3abb751474617b16a983a6836f86ee21"
+      "sha256": "8c2cb5d3627332bded2b06cb4f47acff2e85ec5ad4b760917ff703ef92c3001a"
     },
     {
       "source": "https://cdn.jsdelivr.net/npm/@adguard/scriptlets@latest/dist/redirect-files/googletagservices-gpt.js",
@@ -258,50 +258,50 @@
     {
       "source": "https://easylist-downloads.adblockplus.org/antiadblockfilters.txt",
       "role": "dynamic",
-      "sha256": "5a68e5f960b83020af9fb0a39281fd8fae2d0487d9b78b3e81aeaede1fc0c335",
-      "lastModified": "Wed, 09 Dec 2026 18:54:49 GMT"
+      "sha256": "12883e1680212782e9a685bd24b29213ff8bf9bd6ad203ce36f9ea22947715fe",
+      "lastModified": "Thu, 10 Dec 2026 20:44:56 GMT"
     },
     {
       "source": "https://filters.adtidy.org/extension/ublock/filters/11_optimized.txt",
       "role": "dynamic",
-      "sha256": "091ff9db9ba6225b9800e39e87ff9bb47fbfcbaefa72ffa630f43ff0ae3d9d02",
-      "lastModified": "Wed, 09 Dec 2026 18:52:17 GMT"
+      "sha256": "9fd9105536f85430672c6ad11b1e206b05b77db1b2f1e349cf672a3664080341",
+      "lastModified": "Thu, 10 Dec 2026 19:50:56 GMT"
     },
     {
       "source": "https://filters.adtidy.org/extension/ublock/filters/14_optimized.txt",
       "role": "dynamic",
-      "sha256": "8ede812551998294ef68f55203606664caaf2a5c129f0df29cca3300bd0c9928",
-      "lastModified": "Wed, 09 Dec 2026 17:52:21 GMT"
+      "sha256": "a9882eb135c7da5df5548cf429481794277ba02a2c48bf3af2491a8de54e2210",
+      "lastModified": "Thu, 10 Dec 2026 19:50:56 GMT"
     },
     {
       "source": "https://filters.adtidy.org/extension/ublock/filters/224_optimized.txt",
       "role": "dynamic",
-      "sha256": "11cb8826b745646c2ab49d3fe2823a954ffd4c333512d3de339947351a7f66a6",
-      "lastModified": "Wed, 09 Dec 2026 17:52:21 GMT"
+      "sha256": "2238bb042a4bff83719954c240d616e00f16b93d320119f97e56f2ad4d75f526",
+      "lastModified": "Thu, 10 Dec 2026 19:50:56 GMT"
     },
     {
       "source": "https://filters.adtidy.org/extension/ublock/filters/250_optimized.txt",
       "role": "dynamic",
-      "sha256": "ed9c7a270b9fe1f2501464ce196ec09d0b6e37a5c5a4da58d10c51c71ca289fe",
-      "lastModified": "Wed, 09 Dec 2026 17:52:21 GMT"
+      "sha256": "57f2ccab2b73c9b9a37ca2e7cf945f21fc58182b3b1105308badef8709221757",
+      "lastModified": "Thu, 10 Dec 2026 19:50:57 GMT"
     },
     {
       "source": "https://filters.adtidy.org/extension/ublock/filters/2_optimized.txt",
       "role": "dynamic",
-      "sha256": "d09fcb83f4bebe4f28f2771ddeaa9928c640b680f627b6fcd49911d61c597b79",
-      "lastModified": "Wed, 09 Dec 2026 17:52:22 GMT"
+      "sha256": "6019adeca461c8013ce310e6bd9bba06063d5b34df5c98129fc253b5c0e83ae1",
+      "lastModified": "Thu, 10 Dec 2026 19:50:58 GMT"
     },
     {
       "source": "https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt",
       "role": "dynamic",
-      "sha256": "8f4b28537a41690577c9aa93c8456d1bac95649f4284c412753a86c209e2f421",
-      "lastModified": "Wed, 09 Dec 2026 17:52:25 GMT"
+      "sha256": "45a166b72d1793e4a5896e5e496df74e0b846a1b8a1818e07d13bb256028d4aa",
+      "lastModified": "Thu, 10 Dec 2026 19:51:12 GMT"
     },
     {
       "source": "https://filters.adtidy.org/extension/ublock/filters/7_optimized.txt",
       "role": "dynamic",
-      "sha256": "d19688bf6cc42c93903a37e6192942166e1a48f6e746aa9c65de4a86822bf660",
-      "lastModified": "Wed, 09 Dec 2026 17:52:21 GMT"
+      "sha256": "216acaa9b345ce30028a6547137fec4fb48386a88eb069a85df1b03deca2e42b",
+      "lastModified": "Thu, 10 Dec 2026 19:50:56 GMT"
     },
     {
       "source": "https://firestore.googleapis.com/v1/projects/reserve-5a846/databases/(default)/documents/ipconfig/v3",
@@ -322,8 +322,8 @@
     {
       "source": "https://phishing.army/download/phishing_army_blocklist.txt",
       "role": "dynamic",
-      "sha256": "f6cabfe5274b50324dfcbe1fe70d0c09c4e0c4d2d3d9302a5f172575242e7a6c",
-      "lastModified": "Wed, 09 Dec 2026 17:01:10 GMT"
+      "sha256": "c60560c363619e2e42040a03730ca549a8c8537326f4c6bf4dc897a1e6c25130",
+      "lastModified": "Thu, 10 Dec 2026 20:00:26 GMT"
     },
     {
       "source": "https://proxy.cdn.skk.moe/https/someonewhocares.org/hosts/zero/hosts",
@@ -350,17 +350,17 @@
     {
       "source": "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt",
       "role": "dynamic",
-      "sha256": "d61898ef61e3ca0bc6698e4e7a750e7dae0f3ed27271b25ca65666c787af6547"
+      "sha256": "de5eca9f3fc3b0017a7694cf3b45134d74c29be20355c97ad987525ae85a91e0"
     },
     {
       "source": "https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt",
       "role": "dynamic",
-      "sha256": "a5111a9da30e3df13224b94fe792adc42ff2a5b57bfef6f563a28f473b6b6ac0"
+      "sha256": "de209019994a8057de4b71904fa9392a5c1c7ec4adc9422cb93e3889acc588ad"
     },
     {
       "source": "https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/master/accelerated-domains.china.conf",
       "role": "dynamic",
-      "sha256": "7d5276bc24c615be52cc7e16d6f35d3e13bf5886c59370e7808b545915188ded"
+      "sha256": "8c91c93c46a5308870009a9718c7691896514d16f2a69d6b97a8199f1241c301"
     },
     {
       "source": "https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/master/apple.china.conf",
@@ -370,7 +370,7 @@
     {
       "source": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/thirdparties/pgl.yoyo.org/as/serverlist",
       "role": "dynamic",
-      "sha256": "e289e5b0c2d6f69607401c4a5d73055b56b45a57d1370a7b27e7875e6bc2c53b"
+      "sha256": "c0bbb82d0afde2d4c91d3d5984d7c7aa444fdfbc8e34571fc193990e369be91b"
     },
     {
       "source": "https://reserve-5a846.firebaseio.com/ipconfigv3.json",
@@ -385,32 +385,32 @@
     {
       "source": "https://speedtest-net-servers.cdn.skk.moe/servers.json",
       "role": "dynamic",
-      "sha256": "5c79c5049f0823c4ad051b7ddd83494d85316707616c57bca4851ce72d8b40e4"
+      "sha256": "56cfd249639bbbdea1614557c5ae95ccce35733e2a280cfab16bfa0f418682b5"
     },
     {
       "source": "https://ublockorigin.pages.dev/filters/annoyances.min.txt",
       "role": "dynamic",
-      "sha256": "c2f284ee80875aa91e9ba15a925e76420eb85de3ec34f6ab116f93bee49e7dff"
+      "sha256": "75ee0579d11aeacefe556841d1aa4b8ae199432dd0bdc114eab84506a400120a"
     },
     {
       "source": "https://ublockorigin.pages.dev/filters/badware.min.txt",
       "role": "dynamic",
-      "sha256": "d2d4ad30ded712abe64cd4532cab5a91f1953682e7bc16e11e1fb389f18ee879"
+      "sha256": "28cfbfee0da063bd86eea18a931ae7e0bbaf988b0af5466dbb678900d6308989"
     },
     {
       "source": "https://ublockorigin.pages.dev/filters/filters.min.txt",
       "role": "dynamic",
-      "sha256": "460bc51f7b56fde75cc12f3f44b21f05c5b9838bacb48f1d89b51ae837a228d4"
+      "sha256": "e227dcf1d3426725bdef6dcc629f6504d35c72edb07110d786eefdd4d81db141"
     },
     {
       "source": "https://ublockorigin.pages.dev/filters/privacy.min.txt",
       "role": "dynamic",
-      "sha256": "04bcbf38197abedc7bb20bd206d5abf448913f06d9e048028141f3f15bd34277"
+      "sha256": "ba7784ff8f9ed0481a8a93aa477f1dec54dfdf26466f33e165308e5c221f91c5"
     },
     {
       "source": "https://ublockorigin.pages.dev/filters/unbreak.min.txt",
       "role": "dynamic",
-      "sha256": "68b44bcb91bd5addd8a6311f4caf7a1c75ac330de4d79896b802a02828c97a05"
+      "sha256": "da2a776dd893939afdacac337557927ef90204931261a6d0f44b063fd6c57df3"
     },
     {
       "source": "https://ublockorigin.pages.dev/thirdparties/easylist-annoyances.txt",
@@ -440,7 +440,7 @@
     {
       "source": "List/domainset/speedtest.conf",
       "role": "history",
-      "sha256": "e4ae7afa2305625c48a0ad92681c7d9d38b9b25b96db4783ff57f7c41795a582"
+      "sha256": "1ecf7f6cf9a406ca04f6d7cd1a42b49701ece9b03743d31c2ed786ccb3c2c5b5"
     },
     {
       "source": "RuleMesh code tree (9dbe18183883de6da6cea879aec33abeb76070e4)",
@@ -1351,26 +1351,26 @@
     {
       "path": "Clash/domainset/reject.txt",
       "producer": "writer",
-      "size": 3576845,
-      "sha256": "258e1aac62d5ccebaf81afc2f340ee9404344c1b266f0ac7cc82fbc61986ff55"
+      "size": 3582843,
+      "sha256": "a6259bb7d745a597fc9699d773c2a4ad1a868adbaa3f94949eb222cf3a3b0798"
     },
     {
       "path": "Clash/domainset/reject_extra.txt",
       "producer": "writer",
-      "size": 1992209,
-      "sha256": "16523f3ff8c63365c6e804f8206fd59f12b364517de9e81ce7ddd5fb38fe9445"
+      "size": 1995104,
+      "sha256": "00265e3e949d44ce589cd9984dfc86afb5607c730f24abe7011437c1bbe4cd91"
     },
     {
       "path": "Clash/domainset/reject_phishing.txt",
       "producer": "writer",
-      "size": 3361385,
-      "sha256": "cd994af22fcec1c419d1a4497576d7e02d5f4e15d2405ad088dde32473c8edc4"
+      "size": 3353573,
+      "sha256": "9c65f529e51a3b5149dc603e4a9edf1e6870208c583f7b31c56db22e532fa49b"
     },
     {
       "path": "Clash/domainset/speedtest.txt",
       "producer": "writer",
-      "size": 91641,
-      "sha256": "38377827d5d92cfde49d1d42815d83643eaff8454f53db14ba58be6b5aa6e689"
+      "size": 91923,
+      "sha256": "dd9c625ef21f3e2eac17bdd2933fcb4c59858142b32bcf670e4a80dbf56b2b39"
     },
     {
       "path": "Clash/domainset/spotify.txt",
@@ -1657,8 +1657,8 @@
     {
       "path": "Clash/non_ip/microsoft_cdn.txt",
       "producer": "writer",
-      "size": 3045,
-      "sha256": "316605149fa15f80416017014d9fc946b1a05a4734655322293aa8a5c074cf4a"
+      "size": 2891,
+      "sha256": "27d02a687e58a4c3b8e9eeaa61ad4e78c7c50a1c1b0ae200cbabe0d4d935d378"
     },
     {
       "path": "Clash/non_ip/neteasemusic.txt",
@@ -1916,13 +1916,13 @@
       "path": "Internal/mtproto-dc-config.json",
       "producer": "writer",
       "size": 2549,
-      "sha256": "bb06f752fc7f7f1c6fc983fd327f611dff1e6fa9fca84a324810608d4011ca8e"
+      "sha256": "1fb0b37cc6d00d82824c496584625ec0464b04f577e05c451a5856600311f082"
     },
     {
       "path": "Internal/reject-adguardhome.txt",
       "producer": "writer",
-      "size": 3788432,
-      "sha256": "c52e31f27649319aff78c6d1b330140352fbb85e0475415c00a0f0e5b71ffd53"
+      "size": 3794710,
+      "sha256": "2df4797df9a3a6230d45d93910cdc72dd6dadae924a1647d13f2540d740b3086"
     },
     {
       "path": "Internal/rules/domainset/advertising.json",
@@ -3007,26 +3007,26 @@
     {
       "path": "List/domainset/reject.conf",
       "producer": "writer",
-      "size": 3426474,
-      "sha256": "c1cee3481368664658a259b72db8e862d8fcb50c585a53b5dedc5f9091f99a94"
+      "size": 3432192,
+      "sha256": "0b06e7941ff7be779b18878c1b07ff3fc25e5c12a01bff65975789cce63b5590"
     },
     {
       "path": "List/domainset/reject_extra.conf",
       "producer": "writer",
-      "size": 1894708,
-      "sha256": "fd1dc1f2054bab96083eb6f3e1d79ea253d31982a032c4676ce55fa4da180495"
+      "size": 1897470,
+      "sha256": "d8a9c37fef0c5ad5d3ea46e91e9b771546aea47279111846aeaaf5c7278b3627"
     },
     {
       "path": "List/domainset/reject_phishing.conf",
       "producer": "writer",
-      "size": 3216603,
-      "sha256": "42c8f2429f3851588a62053fa59e833101a3ab891d57d8d26ef2906ccb30699d"
+      "size": 3208614,
+      "sha256": "8dac99470af4104c271eaf82cc35c00837c48c14e0a67711fa46728de18f3826"
     },
     {
       "path": "List/domainset/speedtest.conf",
       "producer": "writer",
-      "size": 91528,
-      "sha256": "1ecf7f6cf9a406ca04f6d7cd1a42b49701ece9b03743d31c2ed786ccb3c2c5b5"
+      "size": 91810,
+      "sha256": "8bd4ab01846048c09cbebc539d32fb5376508ef95adbcbfc8b3f16e0aff14d1f"
     },
     {
       "path": "List/domainset/spotify.conf",
@@ -3313,8 +3313,8 @@
     {
       "path": "List/non_ip/microsoft_cdn.conf",
       "producer": "writer",
-      "size": 3134,
-      "sha256": "01afab637296894f509f3d010b138a85a323f3c14f5f509fefddde23251e892b"
+      "size": 2980,
+      "sha256": "90f2e874e185c644edbbf3c652590b976099f9e4e0a2eb325a84247b6f8ae26e"
     },
     {
       "path": "List/non_ip/neteasemusic.conf",
@@ -3493,8 +3493,8 @@
     {
       "path": "Mock/www-googlesyndication-com_adsbygoogle.js",
       "producer": "downloadMockAssets",
-      "size": 4144,
-      "sha256": "2b009a2e432009a224ee8065036c40ee3abb751474617b16a983a6836f86ee21"
+      "size": 12254,
+      "sha256": "8c2cb5d3627332bded2b06cb4f47acff2e85ec5ad4b760917ff703ef92c3001a"
     },
     {
       "path": "Mock/www-googletagservices-com_gpt.js",
@@ -3979,26 +3979,26 @@
     {
       "path": "Shadowrocket/domainset/reject.conf",
       "producer": "writer",
-      "size": 5396912,
-      "sha256": "5295384657e10a7b1435e0749f1f1e7b2e5703cec0fea98a3488f3180ff6662d"
+      "size": 5406270,
+      "sha256": "b94b609d014b31691aa35ca9c2ad3c98ec1df33da2b8152ffd3fe623093da6c9"
     },
     {
       "path": "Shadowrocket/domainset/reject_extra.conf",
       "producer": "writer",
-      "size": 3168919,
-      "sha256": "a1b04e46d02c11a96fb9f04447c61467bcffa6abf1923d30cd7bd1adcbc9f2b1"
+      "size": 3173410,
+      "sha256": "3b1dd21ddb94ef8b99e19eda206ae605db1daeba5a1a80eaa961b14db96e0b2f"
     },
     {
       "path": "Shadowrocket/domainset/reject_phishing.conf",
       "producer": "writer",
-      "size": 5105362,
-      "sha256": "33199f64ec494d5ee071e8d7ba3bc84ad926de316a39e8a381224c1b8ac47d43"
+      "size": 5099674,
+      "sha256": "de76958def07a361351cf2ff9576f3ce07fb9363edf60fd6e803fa8943dec732"
     },
     {
       "path": "Shadowrocket/domainset/speedtest.conf",
       "producer": "writer",
-      "size": 117077,
-      "sha256": "dcba861856e899ee8d3bcd5761574108994a4a07f43915bb72c7cb15d559c464"
+      "size": 117436,
+      "sha256": "61ab44a17a20b3d3ca7c8c349abebbf4cfdbf6a58ef7e1b11b3c9de3ee81abe6"
     },
     {
       "path": "Shadowrocket/domainset/spotify.conf",
@@ -4285,8 +4285,8 @@
     {
       "path": "Shadowrocket/non_ip/microsoft_cdn.conf",
       "producer": "writer",
-      "size": 3134,
-      "sha256": "01afab637296894f509f3d010b138a85a323f3c14f5f509fefddde23251e892b"
+      "size": 2980,
+      "sha256": "90f2e874e185c644edbbf3c652590b976099f9e4e0a2eb325a84247b6f8ae26e"
     },
     {
       "path": "Shadowrocket/non_ip/neteasemusic.conf",
@@ -4591,8 +4591,8 @@
     {
       "path": "Surfboard/non_ip/microsoft_cdn.conf",
       "producer": "writer",
-      "size": 3045,
-      "sha256": "316605149fa15f80416017014d9fc946b1a05a4734655322293aa8a5c074cf4a"
+      "size": 2891,
+      "sha256": "27d02a687e58a4c3b8e9eeaa61ad4e78c7c50a1c1b0ae200cbabe0d4d935d378"
     },
     {
       "path": "Surfboard/non_ip/neteasemusic.conf",
@@ -5041,26 +5041,26 @@
     {
       "path": "sing-box/domainset/reject.json",
       "producer": "writer",
-      "size": 4948441,
-      "sha256": "5c6dd0071f0b3e3f2a1b990cc9977ef682c168c460b5bfe108fdb57e3a2d8ec3"
+      "size": 4956959,
+      "sha256": "5f7a423e3e6b5f30fd056a990950dc2fcbaeec6a37d51cbf7a9db75def3cd4dc"
     },
     {
       "path": "sing-box/domainset/reject_extra.json",
       "producer": "writer",
-      "size": 2873361,
-      "sha256": "b04249fe1cf4ac25ccc0af585cfca48baf65cb77bb44de5e3045c16f8ddc22ae"
+      "size": 2877453,
+      "sha256": "8ae3d4c4cd1a7852674402776f3ca7914586ed1fc826bb5b8bac017277b5c05a"
     },
     {
       "path": "sing-box/domainset/reject_phishing.json",
       "producer": "writer",
-      "size": 4669512,
-      "sha256": "e2d9fc122812622fb76694704492dab6abbabc147580f4f879c45e9e3582bffb"
+      "size": 4663293,
+      "sha256": "5c9a361e61fef071abb1b68e81e9e36872dc0e084084b3004754ac8d9f754d04"
     },
     {
       "path": "sing-box/domainset/speedtest.json",
       "producer": "writer",
-      "size": 130149,
-      "sha256": "13740edb28c0407651c2598636b6fe8beab6dd1f07b80c4c5e54e78e4550fc67"
+      "size": 130552,
+      "sha256": "f120fd254a1302798f93e511baa4e776b284e6595c7bc0ae396dd5c78f2b16c5"
     },
     {
       "path": "sing-box/domainset/spotify.json",
@@ -5347,8 +5347,8 @@
     {
       "path": "sing-box/non_ip/microsoft_cdn.json",
       "producer": "writer",
-      "size": 2469,
-      "sha256": "40664f0f4c1ded270f10d4d7bb842ffc4f05537e42332058e1535f842622f56e"
+      "size": 2324,
+      "sha256": "b606dc2c7649a8fa21c1497af12881fa9fc462f9411ac97204389eb89c442050"
     },
     {
       "path": "sing-box/non_ip/neteasemusic.json",
