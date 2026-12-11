@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-12-10T20:55:41.720Z
-# Size: 3564
+# Last Updated: 2026-12-11T22:00:08.634Z
+# Size: 3566
 # License: AGPL 3.0
 # Homepage: https://codingmesh.github.io/ruleset/
 # GitHub: https://github.com/codingmesh/rulemesh
@@ -9,7 +9,7 @@
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:3q-59NX4UWNcarJsBLUWtjAYLSAsGfcuB7TjEEp5pGg$
+# $content-hash-v1$:l8pDtSLhIWAddRcHscAN_f5HcJQHsSB9h8P4N0tvh-A$
 #########################################
 ruleset.marker.rulemesh.invalid
 +.fast.com
@@ -2430,6 +2430,7 @@ speedtest.lax01.xfernet.net
 speedtest.lax1.nitelusa.net
 speedtest.linkselect.com.br
 speedtest.logonbroadband.in
+speedtest.lsan.ca.ogital.ai
 speedtest.miam.fl.wtsky.net
 speedtest.milaninternet.com
 speedtest.mobtelecom.com.br
@@ -2508,6 +2509,7 @@ st33.speedtest.techminds.ca
 st35.speedtest.techminds.ca
 st36.speedtest.techminds.ca
 st37.speedtest.techminds.ca
+st38.speedtest.techminds.ca
 stbarriewireless.rogers.com
 stbowmanville.netcrawler.ca
 stguelphwireless.rogers.com
