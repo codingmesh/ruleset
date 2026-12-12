@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-12-11T22:00:08.634Z
-# Size: 3566
+# Last Updated: 2026-12-12T20:46:37.651Z
+# Size: 3567
 # License: AGPL 3.0
 # Homepage: https://codingmesh.github.io/ruleset/
 # GitHub: https://github.com/codingmesh/rulemesh
@@ -9,7 +9,7 @@
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:l8pDtSLhIWAddRcHscAN_f5HcJQHsSB9h8P4N0tvh-A$
+# $content-hash-v1$:0UqwX6g-rgDITxSYd3WLDSAxi0XGviucsYM5br1LDW8$
 #########################################
 ruleset.marker.rulemesh.invalid
 +.fast.com
@@ -2409,6 +2409,7 @@ speedtest.buzzbroadband.com
 speedtest.cenosnetworks.net
 speedtest.chi.sharktech.net
 speedtest.chi1.nitelusa.net
+speedtest.chicago.xiber.net
 speedtest.coliseunet.com.br
 speedtest.connectbv8.com.br
 speedtest.connectjasper.com
