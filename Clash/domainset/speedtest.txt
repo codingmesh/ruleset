@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-12-16T16:00:11.260Z
-# Size: 3570
+# Last Updated: 2026-12-18T11:22:40.174Z
+# Size: 3573
 # License: AGPL 3.0
 # Homepage: https://codingmesh.github.io/ruleset/
 # GitHub: https://github.com/codingmesh/rulemesh
@@ -9,7 +9,7 @@
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:YT99Vi4dojsFIvCJ8ODD72RIMrvTq8TqON5TssL1HQI$
+# $content-hash-v1$:ETEpy3eYtPZjvvjWFxH1imNwvg4-Y0Wpnot0ziOOAbE$
 #########################################
 ruleset.marker.rulemesh.invalid
 +.fast.com
@@ -651,6 +651,7 @@ ookla.nw8.as6453.net
 ookla.opticaltel.com
 ookla.pvu.as6453.net
 ookla.pye.as6453.net
+ookla.scaleblade.com
 ookla.slimnet.com.br
 ookla.snt.utwente.nl
 ookla.svw.as6453.net
@@ -2006,6 +2007,7 @@ speedtest.rajeshcable.com
 speedtest.respawnhost.com
 speedtest.rtm.t-mobile.nl
 speedtest.samparkinfo.com
+speedtest.securing365.com
 speedtest.sesfiber.com.br
 speedtest.sg.aixxycode.id
 speedtest.sinetonline.net
@@ -2371,6 +2373,7 @@ sp1.boomerangtelecom.com.br
 spdtest.omegatelecom.net.br
 speed.kansas.smishcraft.com
 speed.lax-1.serverforge.org
+speednetbc.brsserver.com.br
 speedtest-asiago.wifiweb.it
 speedtest-bne0.encoo.com.au
 speedtest-ist1.netlojik.com
