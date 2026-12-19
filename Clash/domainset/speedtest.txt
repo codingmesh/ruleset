@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-12-18T11:22:40.174Z
-# Size: 3573
+# Last Updated: 2026-12-19T10:48:29.897Z
+# Size: 3576
 # License: AGPL 3.0
 # Homepage: https://codingmesh.github.io/ruleset/
 # GitHub: https://github.com/codingmesh/rulemesh
@@ -9,7 +9,7 @@
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:ETEpy3eYtPZjvvjWFxH1imNwvg4-Y0Wpnot0ziOOAbE$
+# $content-hash-v1$:lXE4nfzj3tQTUMTEudoc7lcIjFzySw7HrEFQDSFpIkU$
 #########################################
 ruleset.marker.rulemesh.invalid
 +.fast.com
@@ -785,6 +785,7 @@ speedtest.vee.com.tw
 speedtest.vpsfree.es
 +.speedtest.warian.net
 speedtest.westpa.net
+speedtest.wifiman.at
 speedtest.wsp.net.br
 speedtest.xipnet.com
 speedtest.yalniz.net
@@ -1786,6 +1787,7 @@ speedtest.meerfarbig.net
 speedtest.mia.upx.net.br
 speedtest.mtl.cooptel.ca
 speedtest.mum.excitel.in
+speedtest.nerdpol.online
 speedtest.netcalibre.net
 speedtest.netwifi.com.tr
 speedtest.nuclearhost.it
@@ -2607,6 +2609,7 @@ speedtest-nl.hyperfilter.com
 speedtest-sossano.wifiweb.it
 speedtest-syd.thecore.net.au
 speedtest-tr.atakanozban.com
+speedtest-tucson.ideatek.com
 speedtest-wichita.kanren.net
 speedtest-zion.fireflyva.com
 speedtest.airnetnetworks.com
